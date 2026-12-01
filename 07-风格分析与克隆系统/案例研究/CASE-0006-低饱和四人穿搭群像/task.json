@@ -1,0 +1,18 @@
+{
+  "profile_id": "quiet-four-friends-fashion-sheet",
+  "profile_version": "1.0",
+  "task_id": "spring-secondhand-book-fair-friends",
+  "flags": {},
+  "bindings": {
+    "group": {"zh":"春日旧书市集散场后站在一起的四位原创年轻朋友","en":"four original young friends together after a spring secondhand-book fair"},
+    "outfits": {"zh":"左起浅绿开衫长裙、褪蓝工作外套和米白宽裤、柔粉上衣和灰棕宽裤、淡黄针织背心与灰蓝中长裙","en":"from left, a pale green cardigan with a long skirt, a faded-blue work jacket and cream wide trousers, a soft-pink blouse with taupe wide trousers, and a pale-yellow vest with a slate-blue midi skirt"},
+    "focal_pair": {"zh":"中间两位读书者的面部以及摊开的小书和装书的帆布包","en":"the middle pair's faces, their open small book and canvas tote of books"},
+    "small_props": {"zh":"左侧小花束、第二人的摊开旧书、第三人的帆布书袋与两本书、右侧小相机","en":"a small bouquet on the left, an open secondhand book for the second friend, a canvas tote with two books for the third, and a small camera on the right"},
+    "negative_space": {"zh":"四人头顶、两侧和脚下连续的暖奶白纸面","en":"continuous warm ivory paper space above, beside and below the four figures"}
+  },
+  "verbatim": [],
+  "rules": [
+    {"id":"T01","module":"D1","field":"subject","category":"content","variation":"project_locked","priority":"must","zh":"四位原创人物是旧书市集散场后的朋友，左起分别握小花束、翻旧书、提装有两本书的帆布袋、持小相机。用不同的发型、朝向和站姿构成四人群像。","en":"Depict four original friends after a secondhand-book fair: from left they hold a small bouquet, read an old book, carry a canvas tote containing two books, and hold a small camera. Give each distinct hair, direction and stance.","evidence":["spring-secondhand-book-fair-friends"],"when":null,"requires":[],"excludes":[],"check":"逐个数四人及四类物件；不沿用参考图的原服饰配件。"},
+    {"id":"T02","module":"B3","field":"technical","category":"presentation","variation":"project_locked","priority":"must","zh":"输出单张竖幅全身插画，四人从头到鞋完整入镜；纯暖白底，无文字、签名或水印。","en":"Deliver one portrait full-body illustration with all four people visible from head to shoes; use a plain warm-ivory background and no text, signature or watermark.","evidence":["spring-secondhand-book-fair-friends"],"when":null,"requires":[],"excludes":[],"check":"查人数、裁切和画面文字。"}
+  ]
+}

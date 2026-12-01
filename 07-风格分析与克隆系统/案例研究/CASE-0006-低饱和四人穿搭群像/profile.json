@@ -1,0 +1,43 @@
+{
+  "system_version": "1.0",
+  "profile_id": "quiet-four-friends-fashion-sheet",
+  "profile_version": "1.0",
+  "basis_kind": "observed",
+  "scope": "单张插画的作品级风格假设；作者、发布时间、制作软件及授权状态未核验。",
+  "references": {
+    "R1": "用户本轮上传的四人服饰群像图，1080×1346 JPEG；归档为 reference.jpeg。局部压缩及平台水印不作为风格核心。",
+    "R1-top": "上方大面积暖白空白，四人头顶高度略错开。",
+    "R1-faces": "四张脸有大眼、细睫毛、淡脸红；头部朝向与表情不同。",
+    "R1-center": "服装主体为雾蓝、粉、奶白、灰蓝色块，四人肩臂和衣角交错。",
+    "R1-details": "手机、耳罩、星形包饰、粉色手袋、饮料杯、徽章和鞋带分布于人物局部。",
+    "R1-bottom": "鞋底近于同一水平带，背景没有绘制地面和投影。"
+  },
+  "modules": {
+    "A1": "active", "B1": "active", "B2": "active", "B3": "active", "B4": "active",
+    "C1": "active", "C2": "active", "C3": "active", "C4": "active", "D1": "active",
+    "E1": "active", "E2": "active", "E3": "active"
+  },
+  "slots": {
+    "group": "四人紧凑但各有朝向的群像",
+    "outfits": "承担冷暖色块交替的四套衣服",
+    "focal_pair": "中心两人的脸和互动道具",
+    "small_props": "各人与主题相关的小物件",
+    "negative_space": "人物之外的连续暖白空白"
+  },
+  "conditions": {},
+  "rules": [
+    {"id":"S01","module":"A1","field":"style","category":"style","variation":"core","priority":"must","zh":"以细灰黑线和平涂低饱和色块塑造{{group}}，像同页展示四个不同衣着与状态的人物；整体轻松而有手绘小幅不规则感。","en":"Build {{group}} with fine charcoal-gray lines and flat muted color areas, presenting four different outfits and states on one page with a relaxed, slightly imperfect drawn quality.","evidence":["R1","R1-center"],"when":null,"requires":[],"excludes":[],"check":"缩图是完整四人群像，放大后线条有轻微手绘起伏，非照片或立体渲染。"},
+    {"id":"S02","module":"B1","field":"style","category":"style","variation":"core","priority":"must","zh":"让{{negative_space}}保持暖奶白；{{outfits}}以雾蓝、灰蓝和奶白为大色面，柔粉与少量棕灰分担暖色，饰物仅有小面积较亮点缀。","en":"Keep {{negative_space}} warm creamy ivory. Give {{outfits}} broad mist-blue, slate-blue and cream areas; balance them with soft pink and a little taupe, reserving brighter color for tiny accessories.","evidence":["R1-center","R1-details"],"when":null,"requires":[],"excludes":[],"check":"色彩主次由衣服大面和小饰物建立，没有高饱和底色或大面积荧光。"},
+    {"id":"S03","module":"B2","field":"environment","category":"style","variation":"core","priority":"must","zh":"用均匀、柔和的无明确方向光表达皮肤和衣物；仅用局部较深同类色说明层叠，不画写实强光、发光边或投射阴影。","en":"Render skin and clothes in even diffuse light without a clear source; use only slightly darker local tones for layering, with no realistic strong light, rim glow or cast shadow.","evidence":["R1-center","R1-bottom"],"when":null,"requires":[],"excludes":[],"check":"脸、手与衣服明暗统一；脚底没有舞台式落影。"},
+    {"id":"S04","module":"B3","field":"narrative","category":"style","variation":"core","priority":"must","zh":"把{{group}}集中在画面中下部，肩臂与衣角轻度交叠，头部高度错开、人物朝向不同；上方与两侧留连续空白，鞋底收在一条松散水平带。","en":"Concentrate {{group}} in the middle and lower frame with slight overlap at shoulders, arms and hems. Stagger head heights and directions; preserve continuous space above and to the sides, with shoes in a loose horizontal band.","evidence":["R1-top","R1-center","R1-bottom"],"when":null,"requires":[],"excludes":[],"check":"四人可逐个指认，头顶和鞋子不裁切，背景不依赖透视场景。"},
+    {"id":"S05","module":"B4","field":"subject","category":"style","variation":"core","priority":"must","zh":"四人均为全身可辨，头相对身体稍大、五官小巧；单个人物的包、书或手持物比躯干小得多，并让鞋袜与袖口成为比例锚点。","en":"Show all four people full length, with slightly enlarged heads and compact features. Keep bags, books and held items much smaller than torsos, using shoes, socks and cuffs as scale cues.","evidence":["R1-faces","R1-details","R1-bottom"],"when":null,"requires":[],"excludes":[],"check":"没有巨大的头、道具或超现实比例。"},
+    {"id":"S06","module":"C1","field":"style","category":"style","variation":"core","priority":"must","zh":"用细灰黑而非纯黑厚线围合头发和衣服；发束、缝线、衣褶、睫毛用更短更细的内部线，面部只用少量点线与轻腮红。","en":"Outline hair and garments in fine charcoal-gray rather than thick pure black. Use shorter finer lines for strands, seams, folds and lashes, with minimal facial marks and gentle blush.","evidence":["R1-faces","R1-center"],"when":null,"requires":[],"excludes":[],"check":"外轮廓连续，内线明显较轻，不靠渐变或描摹写真五官成形。"},
+    {"id":"S07","module":"C2","field":"style","category":"style","variation":"core","priority":"must","zh":"主要外轮廓清楚、平涂色块边界稳定；发梢、褶线和局部手绘线允许轻微断开，人物相叠处用遮挡而非模糊景深分层。","en":"Keep main silhouettes legible and flat-fill boundaries stable; allow small breaks in hair tips, fold marks and hand-drawn strokes, separating overlapping people through occlusion rather than blur.","evidence":["R1-center"],"when":null,"requires":["S06"],"excludes":[],"check":"交叠的手、包带与衣襟各有明确前后，不出现照片式柔焦。"},
+    {"id":"S08","module":"C3","field":"style","category":"style","variation":"core","priority":"must","zh":"重点交代眼神、发形、手与{{small_props}}的接触、服装轮廓；素色大衣面少画褶和纹，背景保持空白。","en":"Resolve gaze, hairstyles, hand-to-{{small_props}} contact and garment silhouettes; leave large garment fields with few folds or patterns and keep the backdrop blank.","evidence":["R1-faces","R1-details"],"when":null,"requires":[],"excludes":[],"check":"脸和接触点可读，大面积衣料没有铺满装饰纹理。"},
+    {"id":"S09","module":"C4","field":"style","category":"style","variation":"core","priority":"should","zh":"质感以微弱纸感或细颗粒和简练的布料缝褶暗示，不模拟真实针织纤维、绒毛或金属高光；别把 JPEG 噪点复制成风格。","en":"Suggest texture with faint paper grain and sparse seams or folds, not literal knit fibers, fur or metallic shine; do not reproduce JPEG artifacts as style.","evidence":["R1-center"],"when":null,"requires":[],"excludes":[],"check":"正常观看近似干净平涂，放大时才见轻微媒介痕迹。"},
+    {"id":"S10","module":"D1","field":"subject","category":"style","variation":"core","priority":"must","zh":"四人的发型、朝向、站姿及{{small_props}}各不相同；肩部和包带可交叉，但手指与道具接触明确，避免四张相同脸换装。","en":"Differentiate the four hairstyles, viewing directions, stances and {{small_props}}. Let shoulders and straps cross where useful, but make fingers contact objects clearly rather than repeating one face in four outfits.","evidence":["R1-faces","R1-details"],"when":null,"requires":[],"excludes":[],"check":"遮住服装颜色仍可凭轮廓和动作分辨四人。"},
+    {"id":"S11","module":"E1","field":"narrative","category":"style","variation":"core","priority":"must","zh":"细节密度集中在四张脸、袖口、包口和{{small_props}}，大块衣服平静；四人之间有局部重叠但每人留清楚的轮廓通道。","en":"Concentrate details in faces, cuffs, bag openings and {{small_props}}, leaving broad garments quiet. Allow local overlaps while preserving a readable silhouette route for each person.","evidence":["R1-faces","R1-center","R1-details"],"when":null,"requires":[],"excludes":[],"check":"放大可看小物，缩图不糊成一团。"},
+    {"id":"S12","module":"E2","field":"narrative","category":"style","variation":"core","priority":"must","zh":"先让读者看{{focal_pair}}，再向两侧识别另两人的差异，最后沿手和{{small_props}}下行检查鞋袜与服装层次。","en":"Let the viewer first find {{focal_pair}}, then compare the two flanking friends and finally follow hands and {{small_props}} down toward footwear and clothing layers.","evidence":["R1-faces","R1-details"],"when":null,"requires":[],"excludes":[],"check":"中心脸部先读，两侧动作第二读，小物件最后读。"},
+    {"id":"S13","module":"E3","field":"mood","category":"style","variation":"core","priority":"should","zh":"以暖底和柔和服装色对照各人不同方向的身体语言；群组亲近、个人状态独立，气氛安静又有轻微活泼。","en":"Contrast a warm quiet ground and soft clothing colors with varied body directions; keep the group close while each person retains an independent mood, calm with slight liveliness.","evidence":["R1-top","R1-faces","R1-center"],"when":null,"requires":[],"excludes":[],"check":"既能读成同伴群像，也不成为完全对称的制服队列。"}
+  ]
+}
