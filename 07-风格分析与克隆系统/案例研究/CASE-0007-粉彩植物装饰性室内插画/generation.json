@@ -1,0 +1,33 @@
+{
+  "system_version": "1.0",
+  "status": "user_approved_for_archive",
+  "tool": "image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "reference_strength": null,
+  "transparent_background": false,
+  "runs": [
+    {
+      "version": "G1",
+      "input": "reference.jpeg",
+      "output": "draft-01.png",
+      "prompt_file": "实际生成提示词.txt",
+      "dimensions": [
+        1049,
+        1499
+      ]
+    }
+  ],
+  "review": {
+    "style": "partial",
+    "content": "pass",
+    "project_constraints": "pass",
+    "text_structure": "pass",
+    "technical": "pass",
+    "series_consistency": "unknown"
+  },
+  "reference_dimensions": [
+    1158,
+    1638
+  ]
+}

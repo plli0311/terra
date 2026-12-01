@@ -1,0 +1,272 @@
+{
+  "system_version": "1.0",
+  "profile_id": "pastel-botanical-decorative-interior",
+  "profile_version": "1.0",
+  "basis_kind": "observed",
+  "scope": "单张作品级提取，作者和原始发布未核验。印刷感仅描述可见画面，不断言真实生产工艺。",
+  "references": {
+    "R1-full": "用户上传 JPEG，1158×1638。归档文件 reference.jpeg。",
+    "R1-color": "上部蓝紫棕榈/仙人掌、灰青叶片；中部珊瑚粉墙；下部奶黄地毯、紫色躺椅。",
+    "R1-space": "上方植物栏杆—中部粉墙—下方人物家具；近景叶片裁切入画。",
+    "R1-scale": "下半人物与上半偏左的一大两小猫形；前后叶片相对人物较大。",
+    "R1-person": "右下侧脸人物、深紫短发、简化鼻口、粉色服装、持书与靠近嘴边的手。",
+    "R1-lines": "叶脉和仙人掌纵线、藤椅边框、头发与手指轮廓。",
+    "R1-edges": "前景叶片和家具遮挡关系；瓷砖和栏杆保持清楚轮廓。",
+    "R1-grain": "粉墙、蓝紫叶片和家具色面上的细颗粒；颗粒来源待核。",
+    "R1-density": "上部植物密、中央粉墙疏、下半家具器物与地板纹样密。",
+    "R1-gaze": "人物位于右下并抬头朝左上猫群；身体斜线对比横向墙带。"
+  },
+  "modules": {
+    "A1": "active",
+    "B1": "active",
+    "B2": "active",
+    "B3": "active",
+    "B4": "active",
+    "C1": "active",
+    "C2": "active",
+    "C3": "active",
+    "C4": "active",
+    "D1": "active",
+    "E1": "active",
+    "E2": "active",
+    "E3": "active"
+  },
+  "slots": {
+    "scene": "主题场景",
+    "frame": "围合画面的植物或大有机形",
+    "pause": "中部低密度暖色区域",
+    "figure": "下部主要人物",
+    "encounter": "上部较小的互动对象",
+    "props": "下部主题器物",
+    "action": "人物手部的主题动作"
+  },
+  "conditions": {
+    "human": {
+      "zh": "有成年人物",
+      "en": "an adult figure is included"
+    }
+  },
+  "rules": [
+    {
+      "id": "S01",
+      "module": "A1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以蓝紫深色细线、明亮粉彩平涂和装饰性重复图案，构建有浅空间的{{scene}}；把人物、小生命与家具组织成可读的生活片段。",
+      "en": "Build {{scene}} as a shallow layered space using fine dark blue-violet contours, luminous pastel flat fills and decorative repeating motifs; organize the figure, small living subjects and furniture into a readable everyday moment.",
+      "evidence": [
+        "R1-full"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "去除题材后，细深线、粉彩平涂、装饰秩序和浅空间仍共同成立。"
+    },
+    {
+      "id": "S02",
+      "module": "B1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让蓝紫与灰青构成{{frame}}和大型家具的冷色骨架；珊瑚粉的{{pause}}横向隔开密集区；奶黄与浅蓝作为明亮底面，深靛色限制在头发、轮廓和小面积暗部。",
+      "en": "Use periwinkle and muted teal for the cool structural masses of {{frame}} and large furniture; let a coral-pink {{pause}} separate dense areas horizontally. Use pale butter yellow and light cyan for luminous grounds and restrict deep indigo to hair, outlines and small dark accents.",
+      "evidence": [
+        "R1-color"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "缩图可分冷色骨架、暖色缓冲带、明亮下部；不把所有物件均匀染粉。"
+    },
+    {
+      "id": "S03",
+      "module": "B2",
+      "field": "environment",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "保持明亮漫射光，使用少量边界清楚的同类色阴影提示衣褶、遮挡与接触。深度主要由线、重叠和图案方向表达，避免强烈写实投影和镜面光。",
+      "en": "Keep bright diffuse light, with a few bounded local-color shadows for folds, occlusion and contact. Convey depth primarily through line, overlap and pattern direction, avoiding strong realistic cast shadows and specular shine.",
+      "evidence": [
+        "R1-person"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "人物和房间的光线统一，明暗不压过色块组织。"
+    },
+    {
+      "id": "S04",
+      "module": "B3",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用三层组织{{scene}}：后层竖向植物及栏杆，中层宽而相对安静的{{pause}}，下层人物、家具与斜向地面；让{{frame}}从画边裁切伸入，交叠清楚而透视略作压缩。",
+      "en": "Organize {{scene}} in three layers: rear upright plants and railing, a broad relatively quiet {{pause}} in the middle, and the figure, furniture and oblique floor below. Crop {{frame}} into the edges with clear overlaps and slightly compressed perspective.",
+      "evidence": [
+        "R1-space"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "能够指出前中后层以及一处完整的粉色缓冲区，前景不会遮住主动作。"
+    },
+    {
+      "id": "S05",
+      "module": "B4",
+      "field": "subject",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让{{figure}}成为下半部主要人物尺度，{{encounter}}是上部较小的浅色锚点；大型叶片包围两者，{{props}}的大小足够识别但不压过人物。",
+      "en": "Make {{figure}} the main human scale in the lower half and {{encounter}} a smaller pale anchor above. Enclose both with large leaves; keep {{props}} recognizable without overpowering the figure.",
+      "evidence": [
+        "R1-scale"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "主角、小生命、大叶片与道具的相对尺度有层次。"
+    },
+    {
+      "id": "S06",
+      "module": "C1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用有轻微起伏的蓝黑细线围合人物和器物；叶脉、藤编与布料用有限短排线，身体和物件以平涂轮廓建立，不用密集素描塑造体积。",
+      "en": "Enclose the figure and objects with slightly irregular fine blue-black lines. Use limited short hatching for leaf veins, wicker and cloth; build bodies and objects through flat silhouettes rather than dense modeled shading.",
+      "evidence": [
+        "R1-lines"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "外轮廓清楚，内部细线有局部用途，没有整页密集素描。"
+    },
+    {
+      "id": "S07",
+      "module": "C2",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "保持植物、人物、家具与瓷砖的硬边轮廓；远近靠遮挡、尺度和疏密区分，局部排线可断，主体边缘不作摄影式虚化。",
+      "en": "Keep plant, figure, furniture and tile contours crisp. Separate depth through overlap, scale and density; allow broken internal hatching without photographic blur at subject edges.",
+      "evidence": [
+        "R1-edges"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "被遮挡部件有合理延续，手和道具交接处清楚。"
+    },
+    {
+      "id": "S08",
+      "module": "C3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "在{{figure}}的侧脸、手和{{action}}的接触点保留准确细节；大片皮肤、衣服与{{pause}}减少纹样，把复杂装饰分配给家具边框、纺织品和地面。",
+      "en": "Resolve {{figure}}’s profile, hands and contact points in {{action}}. Reduce pattern on broad skin, clothes and {{pause}}, assigning more decoration to furniture borders, textiles and floor.",
+      "evidence": [
+        "R1-person"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "主动作可识别，装饰密度不会盖过脸、手或动作物件。"
+    },
+    {
+      "id": "S09",
+      "module": "C4",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "在平涂区域覆盖细而低对比的干燥印刷颗粒，正常观看仍以色块为主；藤编、叶面、布料和陶器通过各自结构线区分，避免厚重水彩晕染和照片材质。",
+      "en": "Place fine low-contrast dry print-like grain over flat fills while keeping color masses dominant at normal viewing size. Distinguish wicker, leaves, cloth and ceramics through their own structural marks, avoiding heavy watercolor bleeds or photographic materials.",
+      "evidence": [
+        "R1-grain"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "颗粒只统一媒介，不能把粉色缓冲区变成高对比噪声。"
+    },
+    {
+      "id": "S10",
+      "module": "D1",
+      "field": "subject",
+      "category": "style",
+      "variation": "conditional",
+      "priority": "must",
+      "zh": "人物出现时，以成年比例描绘{{figure}}：深色短发以整块发形配少量发束，侧脸使用小眼睛、简洁鼻口与轻腮红；身体关节自然、姿态松弛，手明确接触{{action}}。",
+      "en": "When a person is present, depict {{figure}} with adult proportions: a dark bob drawn as a coherent hair mass with a few strands, small profile eye, simple nose and mouth, and light cheek color; keep joints natural, posture relaxed, and hands clearly in contact during {{action}}.",
+      "evidence": [
+        "R1-person"
+      ],
+      "when": "human",
+      "requires": [],
+      "excludes": [],
+      "check": "侧脸克制且有辨识度，没有幼态大眼；手臂与支撑物合理。"
+    },
+    {
+      "id": "S11",
+      "module": "E1",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让上部植物与下部生活道具较密，中间的{{pause}}明显较疏；图案分成大叶轮廓、中等重复纹样和少量微小颗粒三档，保留人物皮肤和部分衣面作为局部休息处。",
+      "en": "Keep upper plants and lower everyday props relatively dense, with a visibly quieter {{pause}} between them. Separate ornament into large leaf silhouettes, medium repeated motifs and faint micro-grain, reserving skin and some clothing as local rests.",
+      "evidence": [
+        "R1-density"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "缩图能见明确的密—疏—密关系；细节不是平均铺满。"
+    },
+    {
+      "id": "S12",
+      "module": "E2",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "由{{figure}}的浅色脸部进入画面，顺着抬头视线找到{{encounter}}，再沿垂藤和器物回到{{action}}；头发暗面和浅色小生命构成相互呼应的焦点。",
+      "en": "Enter through {{figure}}’s pale face, follow the upward gaze to {{encounter}}, then return along hanging vines and objects to {{action}}. Let dark hair and the pale small living subjects form complementary focal points.",
+      "evidence": [
+        "R1-gaze"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "人物实际看向小生命所在方向，关系能从图像读出而非只靠说明。"
+    },
+    {
+      "id": "S13",
+      "module": "E3",
+      "field": "mood",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "用冷色植物对照暖粉墙带，以斜向松弛人体对照横向建筑条带；让丰富装饰围住安静的日常动作，形成悠闲而稍带发现感的气氛。",
+      "en": "Contrast cool plants with the warm pink wall band, and a relaxed diagonal body with horizontal architectural bands; let rich decoration surround a quiet everyday action for a leisurely mood with a small sense of discovery.",
+      "evidence": [
+        "R1-gaze"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "冷暖、动静、斜横对照都有承担者，人物不呈端正摆拍。"
+    }
+  ]
+}

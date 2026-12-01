@@ -1,0 +1,92 @@
+{
+  "profile_id": "pastel-botanical-decorative-interior",
+  "profile_version": "1.0",
+  "task_id": "conservatory-record-afternoon",
+  "flags": {
+    "human": true
+  },
+  "bindings": {
+    "scene": {
+      "zh": "植物环绕的温室唱片休息区",
+      "en": "a conservatory listening nook surrounded by plants"
+    },
+    "frame": {
+      "zh": "棕榈、大叶与仙人掌组成的蓝紫灰青植物群",
+      "en": "periwinkle and muted teal palms, broad leaves and cacti"
+    },
+    "pause": {
+      "zh": "低纹理珊瑚粉墙带",
+      "en": "a low-detail coral-pink wall band"
+    },
+    "figure": {
+      "zh": "坐在左下藤编紫色软垫长椅上的成年女性",
+      "en": "an adult woman seated on a wicker bench with periwinkle upholstery in the lower left"
+    },
+    "encounter": {
+      "zh": "右上搁板上的两只浅奶白小鸟",
+      "en": "two small pale cream finches together on an upper-right shelf"
+    },
+    "props": {
+      "zh": "右下圆桌上的一台唱片机与一只杯子，椅旁三张无字唱片封套",
+      "en": "one record player and one cup on the lower-right round table, with three unlettered record sleeves beside the bench"
+    },
+    "action": {
+      "zh": "一只手托腿上的唱片封套，半张唱片露出；另一手撑在椅面",
+      "en": "one hand supporting a record sleeve with half a record visible on her lap while the other rests on the bench"
+    }
+  },
+  "verbatim": [],
+  "rules": [
+    {
+      "id": "T01",
+      "module": "D1",
+      "field": "subject",
+      "category": "content",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "创作「温室里的唱片午后」：恰好一名成年女性与两只小鸟，人物坐左下并抬头望向右上的鸟；她穿柔粉衬衣和米白宽裤，深靛波浪短发，神态克制。",
+      "en": "Create An Afternoon of Records in the Conservatory with exactly one adult woman and two finches. Seat her in the lower left looking up right toward the birds, wearing a soft-pink blouse and cream wide trousers, with a dark indigo wavy bob and a restrained expression.",
+      "evidence": [
+        "conservatory-record-afternoon"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "核对人数、鸟数、左右关系和视线。"
+    },
+    {
+      "id": "T02",
+      "module": "D1",
+      "field": "subject",
+      "category": "content",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "右下浅蓝圆桌上有一台带唱盘和唱臂的唱片机及一只杯子；人物持一张半露唱片的封套，椅旁另有三张封套；各物件结构可辨。",
+      "en": "Place one record player with a platter and tonearm and one cup on the pale-cyan round table at lower right. The woman holds a sleeve with a record half visible; place three other sleeves beside the bench. Keep the objects structurally legible.",
+      "evidence": [
+        "conservatory-record-afternoon"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "逐个查看唱片机、杯子、腿上封套和椅旁三张封套。"
+    },
+    {
+      "id": "T03",
+      "module": "B3",
+      "field": "technical",
+      "category": "presentation",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "单张约 7:10 竖幅，满幅插画；不添加文字、署名、水印、猫或阅读书本的原动作。人物的脸和手保持完整可见。",
+      "en": "Use one approximately 7:10 full-bleed portrait illustration. Add no writing, signature, watermark, cats or the original book-reading action. Keep the face and hands fully visible.",
+      "evidence": [
+        "conservatory-record-afternoon"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "检查画幅、裁切、文字和原题材残留。"
+    }
+  ]
+}
