@@ -1,0 +1,36 @@
+{
+  "reference_repository": "fengbaifan/Infographic-Style-Repository",
+  "source_commit": "de791bce5cc94f84cef9c022d04c5930cf2c1912",
+  "target_base_commit": "5f24ce86d9e65dbe083847f95719355f51b0cab9",
+  "review_date": "2026-12-02",
+  "files": [
+    {
+      "source_path": "00-信息图形设计链路/01-跨系统配合链路.md",
+      "source_commit": "de791bce5cc94f84cef9c022d04c5930cf2c1912",
+      "sha256": "b0f51fe8eeebf60aeca6f5ce7ee7d27ce1b06d101ae5d5a30d6e3af1f726492d",
+      "terra_path": "01-跨系统配合链路.md",
+      "treatment": "逐份阅读后适配重写"
+    },
+    {
+      "source_path": "00-信息图形设计链路/02-九阶段设计流程规范.md",
+      "source_commit": "de791bce5cc94f84cef9c022d04c5930cf2c1912",
+      "sha256": "10153012377b9c6a4c0c5f9a20fb311ee09d7d2c7048030e2e809eddba7898f9",
+      "terra_path": "02-九阶段设计流程规范.md",
+      "treatment": "逐份阅读后适配重写"
+    },
+    {
+      "source_path": "00-信息图形设计链路/03-设计规范与数字资产前置原则.md",
+      "source_commit": "de791bce5cc94f84cef9c022d04c5930cf2c1912",
+      "sha256": "9eace256bf23abda2faf96e15e83f0a355f8d556619f9715b9453cd804d5b06f",
+      "terra_path": "03-设计规范与数字资产前置原则.md",
+      "treatment": "逐份阅读后适配重写"
+    },
+    {
+      "source_path": "00-信息图形设计链路/04-网页版大模型案例分析学生引导.md",
+      "source_commit": "de791bce5cc94f84cef9c022d04c5930cf2c1912",
+      "sha256": "e854f35ffb6fe4bc3ce05f6211c91f75d47168b3c801d4e62bac99ebae875123",
+      "terra_path": "04-网页版大模型案例分析学生引导.md",
+      "treatment": "逐份阅读后适配重写"
+    }
+  ]
+}
