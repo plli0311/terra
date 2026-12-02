@@ -16,4 +16,4 @@ ISOTYPE 是一套用图符转译信息的设计方法。这个专项研究如何
 
 本目录结构对照 [fengbaifan/xinxikeshihua 的 03 专项（版本 f01bfdb）](https://github.com/fengbaifan/xinxikeshihua/tree/f01bfdbd62467736b72431e609ff695e29e2c2c5/03-ISOTYPE信息图)。内容依据 Terra 现有案例与归档规范整理。
 
-复用图符画法时，将计数单位、重复规则、类别图例和适用区域交给[07 风格分析与克隆操作手册](../07-风格分析与克隆系统/Terra工作流程.md)。
+复用图符画法时，将计数单位、重复规则、类别图例和适用区域交给[06 风格分析与克隆操作手册](../06-风格分析与克隆系统/Terra工作流程.md)。
