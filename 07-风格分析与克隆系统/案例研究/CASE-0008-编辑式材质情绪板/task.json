@@ -1,0 +1,111 @@
+{
+  "profile_id": "editorial-material-moodboard",
+  "profile_version": "1.0",
+  "task_id": "quiet-grove",
+  "flags": {},
+  "bindings": {
+    "theme": {
+      "zh": "Quiet Grove 林间客厅",
+      "en": "Quiet Grove living room"
+    },
+    "palette": {
+      "zh": "苔绿、奶油白、胡桃木棕与古铜",
+      "en": "moss green, ivory, walnut brown and aged bronze"
+    },
+    "materials": {
+      "zh": "十个样片 M01–M10",
+      "en": "ten samples M01–M10"
+    }
+  },
+  "verbatim": [
+    "Quiet Grove",
+    "4:3"
+  ],
+  "rules": [
+    {
+      "id": "T01",
+      "module": "B3",
+      "field": "technical",
+      "category": "presentation",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "采用 4:3 横幅；标题原文 Quiet Grove。",
+      "en": "Use a 4:3 landscape frame; exact title Quiet Grove.",
+      "evidence": [
+        "quiet-grove"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "对照任务清单逐项检查。"
+    },
+    {
+      "id": "T02",
+      "module": "D1",
+      "field": "subject",
+      "category": "content",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "材料表逐行使用：M01 Forest velvet; M02 Sage linen; M03 Ivory boucle; M04 Botanical print; M05 Olive checker; M06 Walnut veneer; M07 Green marble; M08 Aged bronze; M09 Moss paint; M10 Rust jacquard",
+      "en": "Use this material key line by line: M01 Forest velvet; M02 Sage linen; M03 Ivory boucle; M04 Botanical print; M05 Olive checker; M06 Walnut veneer; M07 Green marble; M08 Aged bronze; M09 Moss paint; M10 Rust jacquard",
+      "evidence": [
+        "quiet-grove"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "对照任务清单逐项检查。"
+    },
+    {
+      "id": "T03",
+      "module": "D1",
+      "field": "subject",
+      "category": "content",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "右侧从上到下使用七个等高实色色卡：C01 Chalk ivory #E7E2D4; C02 Mist sage #B6B9A0; C03 Moss #81876A; C04 Olive #626946; C05 Deep pine #273D35; C06 Warm bark #685140; C07 Aged bronze #8F7150；图上只印 C01–C07。",
+      "en": "Use seven equal-height solid color cards from top to bottom: C01 Chalk ivory #E7E2D4; C02 Mist sage #B6B9A0; C03 Moss #81876A; C04 Olive #626946; C05 Deep pine #273D35; C06 Warm bark #685140; C07 Aged bronze #8F7150; print only C01–C07 on the cards.",
+      "evidence": [
+        "quiet-grove"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "对照任务清单逐项检查。"
+    },
+    {
+      "id": "T04",
+      "module": "D1",
+      "field": "subject",
+      "category": "content",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "左侧使用虚构森林绿阅读室照片，奶油白扶手椅和木门框；不冒称真实地点。",
+      "en": "Use an imaginary forest-green reading room image on the left, with an ivory armchair and timber doorway; do not claim a real location.",
+      "evidence": [
+        "quiet-grove"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "对照任务清单逐项检查。"
+    },
+    {
+      "id": "T05",
+      "module": "B3",
+      "field": "technical",
+      "category": "presentation",
+      "variation": "project_locked",
+      "priority": "must",
+      "zh": "标题和清单清楚可读，不加入原刊标志、原价格、供应商或伪造来源；色卡无渐变。",
+      "en": "Keep title and key readable; omit original publication marks, prices, suppliers and fabricated sources; use no gradients in color cards.",
+      "evidence": [
+        "quiet-grove"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "对照任务清单逐项检查。"
+    }
+  ]
+}

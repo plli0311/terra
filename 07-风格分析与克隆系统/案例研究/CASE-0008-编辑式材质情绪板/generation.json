@@ -1,0 +1,26 @@
+{
+  "case": "CASE-0008",
+  "approval_date": "2026-12-02",
+  "reference": "reference.jpeg",
+  "output": "draft-01.png",
+  "actual_prompt": "实际生成提示词.txt",
+  "tool": "image_gen.imagegen",
+  "model": null,
+  "seed": null,
+  "reference_strength": null,
+  "output_pixels": [
+    1448,
+    1086
+  ],
+  "requested_aspect_ratio": "4:3",
+  "overall_technical_acceptance": "fail",
+  "archive_status": "user_approved",
+  "known_deviations": [
+    "色卡轻微明暗变化",
+    "样片较原图更规整且写实"
+  ],
+  "sha256": {
+    "reference.jpeg": "bbdadcc5d6bce438235c767ea61e18a6eb18488974da06cba1789f330d6398fa",
+    "draft-01.png": "45a2304e2bf98d472d61a42acddf33e0d744f274ee75277f1b2dda259055cd90"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "system_version": "1.0",
+  "profile_id": "editorial-material-moodboard",
+  "profile_version": "1.0",
+  "basis_kind": "observed",
+  "references": {
+    "R1": "reference.jpeg；用户提供的1200×900情绪板；单图作品级分析"
+  },
+  "modules": {
+    "A1": "active",
+    "B1": "active",
+    "B2": "active",
+    "B3": "active",
+    "B4": "active",
+    "C1": "active",
+    "C2": "active",
+    "C3": "active",
+    "C4": "active",
+    "D1": "active",
+    "E1": "active",
+    "E2": "active",
+    "E3": "active"
+  },
+  "slots": {
+    "theme": "主题",
+    "palette": "色彩角色",
+    "materials": "材料集合"
+  },
+  "conditions": {},
+  "rules": [
+    {
+      "id": "S01",
+      "module": "A1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以白底编辑版面组织{{theme}}，把空间灵感照片、实体材料拼贴与平面色卡结合。",
+      "en": "Organize {{theme}} as a white editorial page combining an interior inspiration photograph, tactile material collage and flat color cards.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "三种视觉形式清楚分工。",
+      "observation_region": "全页"
+    },
+    {
+      "id": "S02",
+      "module": "B1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用{{palette}}构成有明暗差的近邻色群，小面积暖色材质作强调；白底连接全部色块。",
+      "en": "Use {{palette}} as a related color family with value contrast, small warm material accents and a unifying white ground.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "色相可换，白底与深浅层次保留。",
+      "observation_region": "中央及右侧"
+    },
+    {
+      "id": "S03",
+      "module": "B2",
+      "field": "environment",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用柔和漫射光与浅接触阴影提示样片厚度，限制强烈投影。",
+      "en": "Use soft diffuse light and shallow contact shadows to convey sample thickness; restrain strong cast shadows.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "样片接触成立而不是悬浮。",
+      "observation_region": "样片遮挡处"
+    },
+    {
+      "id": "S04",
+      "module": "B3",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "左窄栏放灵感和材料清单，中间宽栏放错位叠压的样片，右窄栏放标题和色卡，外围留白。",
+      "en": "Place inspiration and the material key in a narrow left column, staggered overlapping samples in a wide center, and title and color cards in a narrow right column; preserve outer white space.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "三栏可独立识别且互不侵入。",
+      "observation_region": "全页三栏"
+    },
+    {
+      "id": "S05",
+      "module": "B4",
+      "field": "subject",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让主要纹样样片较大，纯色片辅助配色，窄条与小金属件作尺度变化；所有编号保持可读。",
+      "en": "Make principal patterned samples larger, use plain samples for color support, and introduce scale variation with narrow strips and a small metal fitting; keep all IDs legible.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "大小服务识别而非量值。",
+      "observation_region": "中央不同矩形"
+    },
+    {
+      "id": "S06",
+      "module": "C1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以摄影式表面细节建立材料形态，以简洁印刷字和实色矩形建立编辑信息。",
+      "en": "Build materials through photographic surface detail, and editorial information through restrained type and solid rectangles.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "真实表面与平面信息分工。",
+      "observation_region": "照片与样片"
+    },
+    {
+      "id": "S07",
+      "module": "C2",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "布料边缘允许纤维或齿状裁口，硬质样片保持整齐切边，遮挡顺序清楚。",
+      "en": "Allow fibers or pinked edges on textiles, retain straight cuts on rigid samples, and clarify overlap order.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不同材质边缘不统一成圆角卡片。",
+      "observation_region": "布料边与石材边"
+    },
+    {
+      "id": "S08",
+      "module": "C3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "细节集中在材料表面，白底保持干净；标题用优雅衬线斜体，小标题与材料清单分层。",
+      "en": "Concentrate detail on material surfaces and keep the ground clean; use elegant italic serif display type and separate heading and key levels.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "纹理不污染文字留白区。",
+      "observation_region": "文字与白底"
+    },
+    {
+      "id": "S09",
+      "module": "C4",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "区分织纹、绒毛、石纹、木纹和金属反光，让纹理方向附着于各样片。",
+      "en": "Distinguish weave, pile, stone veins, wood grain and metallic highlights, attaching texture direction to each sample.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不能把所有材料套同一噪点滤镜。",
+      "observation_region": "中央样片"
+    },
+    {
+      "id": "S10",
+      "module": "D1",
+      "field": "subject",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "为{{materials}}逐一设置唯一材料编号，图中编号与文字表一一对应；颜色使用另一套编号。",
+      "en": "Assign unique material IDs to {{materials}}, match image IDs one-to-one to the key, and use a separate ID namespace for colors.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "复核重号漏号及两套索引。",
+      "observation_region": "中央及左下编号表"
+    },
+    {
+      "id": "S11",
+      "module": "E1",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让中央拼贴最密，左右说明较疏，花纹与素面相邻提供局部停顿。",
+      "en": "Keep the center densest and side information quieter; place patterned and plain surfaces next to each other for local pauses.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "缩图可见中密边疏。",
+      "observation_region": "中密边疏"
+    },
+    {
+      "id": "S12",
+      "module": "E2",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以中央纹理组合吸引注意，再回到灵感照片理解情绪，通过编号查清单并在右侧色卡总结。",
+      "en": "Attract attention with the central material group, return to the inspiration photo for mood, consult the key through IDs, and summarize with the right-hand palette.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "阅读路径是可验证的设计假设。",
+      "observation_region": "中央及左栏照片"
+    },
+    {
+      "id": "S13",
+      "module": "E3",
+      "field": "mood",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用不规则叠放对照规则色卡，以柔软织物对照硬质材料，形成克制的触觉张力。",
+      "en": "Contrast irregular layering with regular color cards and soft textiles with rigid materials for restrained tactile tension.",
+      "evidence": [
+        "R1"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "保留两组可见对照。",
+      "observation_region": "中央与右侧"
+    }
+  ],
+  "limitations": [
+    "仅单图观察，尚未验证跨作者或跨题材普适性。",
+    "纹理是视觉判断，不证明原样片真实材质或生产工艺。"
+  ]
+}

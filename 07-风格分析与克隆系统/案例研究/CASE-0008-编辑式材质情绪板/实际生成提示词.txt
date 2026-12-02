@@ -1,0 +1,29 @@
+Use case: ads-marketing / editorial material moodboard. Create a refined NEW landscape 4:3 interior-design editorial page. The attached image is the visual and layout reference only. Borrow its generous white margins, small precise editorial typography, asymmetric overhead layering of tactile material samples, isolated left-side interior photograph, and tall right-hand color strip. New concept: "Quiet Grove", a moss-green, ivory, walnut and aged-bronze living room. It must feel like an art-directed interiors magazine spread photographed on clean white paper, not a rendered room or an infographic dashboard.
+
+COMPOSITION: landscape white page with 3 separated regions. Narrow left region about 19% of page width: small bold heading "The inspiration", and below it only the short sentence "Soft greens, warm timber and aged bronze." Then one upright black-framed interior photograph of an imaginary quiet forest-green reading room, cream upholstered chair, walnut door frame and gentle daylight. Below photo a short, fully legible material key headed "Materials", two short columns if needed. Wide central region about 58%: a single irregular cluster of material swatches, aligned mostly upright with staggered heights and clear local overlaps, soft shallow contact shadows, abundant white channels outside the cluster. Narrow right region about 15%: elegant large high-contrast italic serif title "Quiet Grove" at upper right, small bold heading "The colour card", below a tall seamless vertical stack of SEVEN equal-height color blocks. Entire frame must leave clear outer margins. No extra borders around the whole page.
+
+CENTRAL OBJECTS: exactly TEN distinct samples, each individually visible and bearing its SMALL unique code once in a corner: M01 dark forest-green velvet; M02 pale sage linen with pinked fabric edges; M03 small ivory boucle with fuzzy textile edge; M04 one large green-and-ivory botanical-print textile in the upper right of the cluster, a secondary ochre leaf accent; M05 medium cream/olive geometric checker weave; M06 tall narrow walnut veneer; M07 narrow polished green marble slab with subtle ivory veins; M08 a single short cylindrical aged bronze handle laid horizontally across lower middle samples, with restrained metallic highlight; M09 a matte moss-green paint card; M10 a small rust-brown jacquard swatch at lower left. Place some plain fabric fields directly beside patterned ones, reveal enough of every swatch to identify it. Weave, pile, grain, stone veins and brushed metal must be physically different. No duplicate samples, no clips or scissors, no extra swatches.
+
+MATERIAL KEY exact text:
+M01 Forest velvet
+M02 Sage linen
+M03 Ivory boucle
+M04 Botanical print
+M05 Olive checker
+M06 Walnut veneer
+M07 Green marble
+M08 Aged bronze
+M09 Moss paint
+M10 Rust jacquard
+
+RIGHT COLOR STRIP, top to bottom, seven distinct flat rectangles with small labels:
+C01 Chalk ivory, approximate #E7E2D4
+C02 Mist sage, approximate #B6B9A0
+C03 Moss, approximate #81876A
+C04 Olive, approximate #626946
+C05 Deep pine, approximate #273D35
+C06 Warm bark, approximate #685140
+C07 Aged bronze, approximate #8F7150
+Print only C01-C07 within the blocks, not the color names or hex codes. These are categorical color samples, not a quantitative chart. Equal dimensions, no gradients.
+
+TYPOGRAPHY: true readable restrained editorial type; bold small sans-serif section headings, small serif material key, graceful large italic serif title. Text never sits over swatch detail except tiny code markers. Color strip and central tactile samples are clearly different graphic modes. Illumination is diffuse upper-left studio daylight; gentle contact shadows add thickness but no harsh casts or perspective tilt to the page. Crisp high-resolution textile detail with natural subtle grain, no artificial overall vintage filter. No original publication logo, prices, supplier names, website or fabricated source claims. No other text.
