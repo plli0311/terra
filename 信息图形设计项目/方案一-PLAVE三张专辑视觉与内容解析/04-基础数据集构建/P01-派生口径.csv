@@ -1,0 +1,9 @@
+derived_metric_id,source_table,group_field,filter_rule,formula,denominator_definition,rounding_rule,missing_rule,validation_note
+M01,P01-曲目.csv,album_id,当前三张指定专辑,按 album_id 计数 track_no,每张专辑官网曲目表,整数；首,无,三张现有曲目数均为 5；只能说明本样本曲数相同
+M02,P01-版本家族.csv,album_id,官方 PACKSHOT 一级版本家族；不计成员款和套装,按 album_id 去重计数 version_id,官方公告列示的一级版本名称,整数；类,无,现有结果为 A01=3、A02=4、A03=3；版本类别定义须一致
+M03,P01-Hanteo首周销量.csv,album_id,各作品发行首周，按榜单来源所定义的七日窗口,直接引用 sales_value；不得跨来源合并,无,整数；张,缺少原值则不计算,三条原始记录分别为 1038308、1255801、1322973
+M04,P01-首周销量变化.csv,"base_album_id,comparison_album_id",A01→A02、A02→A03、A01→A03,change_value=comparison.sales_value-base.sales_value,base_album_id 对应的 Hanteo sales_value,整数；张,任一原值缺失则留空,复算差值应为 217493、67172、284665
+M05,P01-首周销量变化.csv,"base_album_id,comparison_album_id",同 M04；以基准销量为分母,growth_pct=(comparison.sales_value-base.sales_value)/base.sales_value×100,base_album_id 对应的 Hanteo sales_value,小数；%，四舍五入一位,分母为 0 或任一原值缺失则留空,复算应为 20.9%、5.3%、27.4%；百分数显示时勿再乘 100
+M06,P01-团体概念照.csv,album_id,每张专辑只计官方 A、B 团体发布页,按 album_id 计数 source_id,每张专辑的 A、B 两个已收录页面,整数；发布页,未覆盖专辑留空,当前采集六个发布页，不等于全体官方照片数量
+M07,P01-官方图片采集.csv,"album_id,asset_type",阶段03选入的官网样本；封面和团体照分开,按 asset_type 分组计数 asset_id,已选图片采集表,整数；张,无样本不写零，写明未采集,目前 3 张封面和 6 张概念照；是样本规模
+M08,P01-Circle零售周榜.csv,"album_id,chart_year,chart_week",仅 Circle 2025 年第 6 周零售专辑榜,直接读取 rank、retail_value，不与 Hanteo 相加,Circle Chart 指定周报,rank 为名次；retail_value 为张,没有周榜记录即为未纳入，不表示销量为零,现仅 A01 一条，作为单案注释，不能三专辑横向比较
