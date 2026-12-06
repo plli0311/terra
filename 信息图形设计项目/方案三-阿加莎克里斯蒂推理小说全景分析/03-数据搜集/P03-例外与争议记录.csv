@@ -1,0 +1,8 @@
+﻿exception_id,work_id,field,source_id_a,source_id_b,issue,decision,status,next_action,checked_date
+P03-X001,P03-W066,writing_time,S26,S31,S26脚注称战时写作；S31同时记录早期1940年代与较晚写作的争论,写作年份留空，记录有争议；1976出版年独立保留,未解决,核对正版自传与John Curran研究的具体版本和页码,2026-12-06
+P03-X002,,scope,S25,S24,Novel目录混入Westmacott及其他作者续作,按作者、体裁和项目范围逐项筛选，不按目录总条数计数,已确定筛选规则,持续保留排除依据；新增页面不能自动进入66部,2026-12-06
+P03-X003,,scope_and_date,S42,S26,Greenshore Folly页面标Novel和1954，正文说明1954写作早期中篇，S26列2013,中篇不另计入66部；1954只用于早期稿写作事件,已确定项目处理,不将页首1954当作已核首版年,2026-12-06
+P03-X004,P03-W036,title,S26,S39,S26题名误拼Sparking Cyanide，作品页为Sparkling Cyanide,保留source_title；original_title规范为Sparkling Cyanide,已处理,维持同一work_id,2026-12-06
+P03-X005,P03-W036,version_identity,S39,,Sparkling Cyanide与Yellow Iris的调查者和凶手不同,长篇、短篇及改编分别识别；不给长篇套用其他版本的情节,已确定采集规则,按选定小说版本补核人物与案件,2026-12-06
+P03-X006,,source_authority,S25,,官网页脚链接的Community Forum Archive为读者讨论,不得因同属域名就记为官方编辑事实来源,已确定采集规则,只作线索；回查编辑文章或正版正文,2026-12-06
+P03-X007,,scope,S43,S26,Murder in the Mews有同名中篇与1937年四篇故事集，PDF标NC,依作品正文说明排除故事与集子；不把NC自行扩写为未经核实的含义,已处理,本项目不将集子作为一部长篇,2026-12-06

@@ -1,0 +1,5 @@
+﻿event_id,work_id,event_type,time_raw,event_year,date_precision,source_id,source_locator,description,verification_status,note,accessed_date
+P03-EV001,P03-W001,开始创作,1916,1916,年份,S27,正文首部小说创作段落,1916年开始创作The Mysterious Affair at Styles,已核官方说明,不视为精确完稿日期,2026-12-06
+P03-EV002,P03-W008,主要写作,1927,1927,年份,S28,March / Exploring the 1920s,1927年前往加那利群岛期间完成The Mystery of the Blue Train的大部分写作,已核官方说明,保留大部分写作措辞,2026-12-06
+P03-EV003,P03-W065,写作,二战期间,,历史时期,S29,More about this story,Curtain在二战期间写成,已核官方说明,不补造具体年份；1975为出版年,2026-12-06
+P03-EV004,P03-W048,早期稿写作,1954,1954,年份,S30,More about this story,1954年写作The Greenshore Folly早期中篇稿，后扩写为Dead Man's Folly,已核官方说明,事件关联长篇；中篇不单独纳入66部,2026-12-06

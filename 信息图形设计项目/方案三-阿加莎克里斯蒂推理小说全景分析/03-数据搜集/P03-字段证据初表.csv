@@ -1,0 +1,37 @@
+﻿evidence_id,work_id,subject,field,value,unit,source_id,locator,evidence_type,verification_status,spoiler_level,accessed_date,note
+P03-E001,,P03研究范围,official_crime_novel_count,66,部,S24,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E002,,Hercule Poirot,official_original_novel_count,33,部,S32,The greatest mind in Europe,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,角色相关数量；不是本项目逐部调查核验结果
+P03-E003,,Miss Marple,official_novel_count,12,部,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E004,,Tommy & Tuppence,official_novel_count,4,部,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,短篇集另列，不并入此数量
+P03-E005,,Tommy & Tuppence,official_collection_count,1,部集子,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外数量；不进入66部统计
+P03-E006,,Ariadne Oliver,official_novel_appearance_count,7,部,S35,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,出现不自动等于调查
+P03-E007,P03-W001,The Mysterious Affair at Styles,first_publication_US,1920-10,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E008,P03-W001,The Mysterious Affair at Styles,first_publication_UK,1921-01,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E009,P03-W001,Hercule Poirot,first_novel_appearance_year,1920,年,S27,正文首部小说及波洛介绍,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E010,P03-W002,Tommy & Tuppence,first_novel_appearance_year,1922,年,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E011,P03-W010,Miss Marple,first_novel_appearance_year,1930,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E012,,Miss Marple,first_short_story_appearance_year,1927,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外短篇登场；不得标为本项目小说登场年
+P03-E013,P03-W020,Hercule Poirot,investigator,Hercule Poirot,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
+P03-E014,P03-W020,Superintendent Battle,investigator,Superintendent Battle,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
+P03-E015,P03-W020,Colonel Race,investigator,Colonel Race,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
+P03-E016,P03-W020,Ariadne Oliver,investigator,Ariadne Oliver,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
+P03-E017,P03-W014,Hercule Poirot,investigator,Hercule Poirot,人物,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
+P03-E018,P03-W022,Hercule Poirot,investigator,Hercule Poirot,人物,S37,音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
+P03-E019,P03-W010,Miss Marple,investigator,Miss Marple,人物,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
+P03-E020,P03-W036,Colonel Johnny Race,investigator,Colonel Johnny Race,人物,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
+P03-E021,P03-W014,Murder on the Orient Express,discovery_site_raw,列车包厢,地点,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,仅证明发现现场；犯罪地点另核
+P03-E022,P03-W022,Death on the Nile,setting_raw,尼罗河游船旅程,场景,S37,简介和音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不替代每起犯罪的具体位置
+P03-E023,P03-W010,The Murder at the Vicarage,discovery_site_raw,牧师书房,地点,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不自动等同犯罪发生地
+P03-E024,P03-W036,Sparkling Cyanide,crime_site_raw,伦敦西区餐厅,地点,S39,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,其他关联案件另核
+P03-E025,P03-W026,And Then There Were None,setting_raw,Soldier Island,地点,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,虚构地点不补造坐标
+P03-E026,P03-W026,And Then There Were None,setting_region_raw,德文海岸附近,地域,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,背景地域不代表所有案件地点
+P03-E027,P03-W006,Dr Sheppard,culprit_name,Dr Sheppard,人物,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,职业类别、受害者关系及正文定位待补
+P03-E028,P03-W006,Dr Sheppard,narrative_role,第一人称叙述者,角色,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,叙述者不是职业分类
+P03-E029,P03-W014,Murder on the Orient Express,multiple_culprits,是,状态,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数
+P03-E030,P03-W014,Murder on the Orient Express,motive_raw,集体复仇,描述,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,条件加入维度；尚未归类统计
+P03-E031,P03-W022,Death on the Nile,multiple_culprits,是,状态,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数
+P03-E032,P03-W022,Death on the Nile,plot_relationship_raw,三角恋,描述,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,不能替代凶手—受害者逐对关系
+P03-E033,P03-W066,Sleeping Murder,writing_time_status,存在争议,状态,S31,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,不指定确切写作年；保留与S26脚注的冲突
+P03-E034,P03-W036,Sparkling Cyanide,alternate_US_title,Remembered Death,题名,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,同一作品不同市场题名，不增加作品数
+P03-E035,P03-W036,Sparkling Cyanide,first_publication_US,1945-02,月份,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
+P03-E036,,全部阿加莎作品,poisoned_victims_reported,超过80,人,S41,Sparkling Cyanide and Other Poisons,官方页面转述,所列字段已核官方页面；非整书核验,情节剧透,2026-12-06,仅记录口径边界；不得作为66部小说的案件数或比例分子
