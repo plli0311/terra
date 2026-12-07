@@ -1,37 +1,75 @@
-﻿evidence_id,work_id,subject,field,value,unit,source_id,locator,evidence_type,verification_status,spoiler_level,accessed_date,note
-P03-E001,,P03研究范围,official_crime_novel_count,66,部,S24,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E002,,Hercule Poirot,official_original_novel_count,33,部,S32,The greatest mind in Europe,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,角色相关数量；不是本项目逐部调查核验结果
-P03-E003,,Miss Marple,official_novel_count,12,部,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E004,,Tommy & Tuppence,official_novel_count,4,部,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,短篇集另列，不并入此数量
-P03-E005,,Tommy & Tuppence,official_collection_count,1,部集子,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外数量；不进入66部统计
-P03-E006,,Ariadne Oliver,official_novel_appearance_count,7,部,S35,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,出现不自动等于调查
-P03-E007,P03-W001,The Mysterious Affair at Styles,first_publication_US,1920-10,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E008,P03-W001,The Mysterious Affair at Styles,first_publication_UK,1921-01,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E009,P03-W001,Hercule Poirot,first_novel_appearance_year,1920,年,S27,正文首部小说及波洛介绍,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E010,P03-W002,Tommy & Tuppence,first_novel_appearance_year,1922,年,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E011,P03-W010,Miss Marple,first_novel_appearance_year,1930,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E012,,Miss Marple,first_short_story_appearance_year,1927,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外短篇登场；不得标为本项目小说登场年
-P03-E013,P03-W020,Hercule Poirot,investigator,Hercule Poirot,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
-P03-E014,P03-W020,Superintendent Battle,investigator,Superintendent Battle,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
-P03-E015,P03-W020,Colonel Race,investigator,Colonel Race,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
-P03-E016,P03-W020,Ariadne Oliver,investigator,Ariadne Oliver,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品
-P03-E017,P03-W014,Hercule Poirot,investigator,Hercule Poirot,人物,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
-P03-E018,P03-W022,Hercule Poirot,investigator,Hercule Poirot,人物,S37,音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
-P03-E019,P03-W010,Miss Marple,investigator,Miss Marple,人物,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
-P03-E020,P03-W036,Colonel Johnny Race,investigator,Colonel Johnny Race,人物,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,
-P03-E021,P03-W014,Murder on the Orient Express,discovery_site_raw,列车包厢,地点,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,仅证明发现现场；犯罪地点另核
-P03-E022,P03-W022,Death on the Nile,setting_raw,尼罗河游船旅程,场景,S37,简介和音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不替代每起犯罪的具体位置
-P03-E023,P03-W010,The Murder at the Vicarage,discovery_site_raw,牧师书房,地点,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不自动等同犯罪发生地
-P03-E024,P03-W036,Sparkling Cyanide,crime_site_raw,伦敦西区餐厅,地点,S39,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,其他关联案件另核
-P03-E025,P03-W026,And Then There Were None,setting_raw,Soldier Island,地点,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,虚构地点不补造坐标
-P03-E026,P03-W026,And Then There Were None,setting_region_raw,德文海岸附近,地域,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,背景地域不代表所有案件地点
-P03-E027,P03-W006,Dr Sheppard,culprit_name,Dr Sheppard,人物,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,职业类别、受害者关系及正文定位待补
-P03-E028,P03-W006,Dr Sheppard,narrative_role,第一人称叙述者,角色,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,叙述者不是职业分类
-P03-E029,P03-W014,Murder on the Orient Express,multiple_culprits,是,状态,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数
-P03-E030,P03-W014,Murder on the Orient Express,motive_raw,集体复仇,描述,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,条件加入维度；尚未归类统计
-P03-E031,P03-W022,Death on the Nile,multiple_culprits,是,状态,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数
-P03-E032,P03-W022,Death on the Nile,plot_relationship_raw,三角恋,描述,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,不能替代凶手—受害者逐对关系
-P03-E033,P03-W066,Sleeping Murder,writing_time_status,存在争议,状态,S31,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,不指定确切写作年；保留与S26脚注的冲突
-P03-E034,P03-W036,Sparkling Cyanide,alternate_US_title,Remembered Death,题名,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,同一作品不同市场题名，不增加作品数
-P03-E035,P03-W036,Sparkling Cyanide,first_publication_US,1945-02,月份,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,
-P03-E036,,全部阿加莎作品,poisoned_victims_reported,超过80,人,S41,Sparkling Cyanide and Other Poisons,官方页面转述,所列字段已核官方页面；非整书核验,情节剧透,2026-12-06,仅记录口径边界；不得作为66部小说的案件数或比例分子
+﻿evidence_id,work_id,subject,field,value,unit,source_id,locator,evidence_type,verification_status,spoiler_level,accessed_date,note,case_id,edition_id,related_subject
+P03-E001,,P03研究范围,official_crime_novel_count,66,部,S24,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E002,,Hercule Poirot,official_original_novel_count,33,部,S32,The greatest mind in Europe,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,角色相关数量；不是本项目逐部调查核验结果,,,
+P03-E003,,Miss Marple,official_novel_count,12,部,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E004,,Tommy & Tuppence,official_novel_count,4,部,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,短篇集另列，不并入此数量,,,
+P03-E005,,Tommy & Tuppence,official_collection_count,1,部集子,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外数量；不进入66部统计,,,
+P03-E006,,Ariadne Oliver,official_novel_appearance_count,7,部,S35,开头数量说明,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,出现不自动等于调查,,,
+P03-E007,P03-W001,The Mysterious Affair at Styles,first_publication_US,1920-10,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E008,P03-W001,The Mysterious Affair at Styles,first_publication_UK,1921-01,月份,S27,正文英美出版段落,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E009,P03-W001,Hercule Poirot,first_novel_appearance_year,1920,年,S27,正文首部小说及波洛介绍,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E010,P03-W002,Tommy & Tuppence,first_novel_appearance_year,1922,年,S34,The Beginning,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E011,P03-W010,Miss Marple,first_novel_appearance_year,1930,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E012,,Miss Marple,first_short_story_appearance_year,1927,年,S33,The Creation,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,范围外短篇登场；不得标为本项目小说登场年,,,
+P03-E013,P03-W020,Hercule Poirot,investigator,Hercule Poirot,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品,,,
+P03-E014,P03-W020,Superintendent Battle,investigator,Superintendent Battle,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品,,,
+P03-E015,P03-W020,Colonel Race,investigator,Colonel Race,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品,,,
+P03-E016,P03-W020,Ariadne Oliver,investigator,Ariadne Oliver,人物,S35,Cards on the Table,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,每人单行；不是四部作品,,,
+P03-E017,P03-W014,Hercule Poirot,investigator,Hercule Poirot,人物,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,,,,
+P03-E018,P03-W022,Hercule Poirot,investigator,Hercule Poirot,人物,S37,音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,,,,
+P03-E019,P03-W010,Miss Marple,investigator,Miss Marple,人物,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,,,,
+P03-E020,P03-W036,Colonel Johnny Race,investigator,Colonel Johnny Race,人物,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,,,,
+P03-E021,P03-W014,Murder on the Orient Express,discovery_site_raw,列车包厢,地点,S36,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,仅证明发现现场；犯罪地点另核,,,
+P03-E022,P03-W022,Death on the Nile,setting_raw,尼罗河游船旅程,场景,S37,简介和音频版本介绍,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不替代每起犯罪的具体位置,,,
+P03-E023,P03-W010,The Murder at the Vicarage,discovery_site_raw,牧师书房,地点,S38,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,不自动等同犯罪发生地,,,
+P03-E024,P03-W036,Sparkling Cyanide,crime_site_raw,伦敦西区餐厅,地点,S39,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,其他关联案件另核,,,
+P03-E025,P03-W026,And Then There Were None,setting_raw,Soldier Island,地点,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,虚构地点不补造坐标,,,
+P03-E026,P03-W026,And Then There Were None,setting_region_raw,德文海岸附近,地域,S06,简介,官方页面转述,所列字段已核官方页面；非整书核验,案件设定,2026-12-06,背景地域不代表所有案件地点,,,
+P03-E027,P03-W006,Dr Sheppard,culprit_name,Dr Sheppard,人物,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,职业、受害者关系及正文定位已在2026-12-07补入正文证据；复用同一人物，不重复计数,,,
+P03-E028,P03-W006,Dr Sheppard,narrative_role,第一人称叙述者,角色,S40,讨论The Murder of Roger Ackroyd的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,叙述者不是职业分类,,,
+P03-E029,P03-W014,Murder on the Orient Express,multiple_culprits,是,状态,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数,,,
+P03-E030,P03-W014,Murder on the Orient Express,motive_raw,集体复仇,描述,S40,讨论Murder on the Orient Express的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,条件加入维度；尚未归类统计,,,
+P03-E031,P03-W022,Death on the Nile,multiple_culprits,是,状态,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,此条不证明完整名单或人数,,,
+P03-E032,P03-W022,Death on the Nile,plot_relationship_raw,三角恋,描述,S40,讨论Death on the Nile的段落,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-06,不能替代凶手—受害者逐对关系,,,
+P03-E033,P03-W066,Sleeping Murder,writing_time_status,存在争议,状态,S31,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,不指定确切写作年；保留与S26脚注的冲突,,,
+P03-E034,P03-W036,Sparkling Cyanide,alternate_US_title,Remembered Death,题名,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,同一作品不同市场题名，不增加作品数,,,
+P03-E035,P03-W036,Sparkling Cyanide,first_publication_US,1945-02,月份,S39,More about this story,官方页面转述,所列字段已核官方页面；非整书核验,无,2026-12-06,,,,
+P03-E036,,全部阿加莎作品,poisoned_victims_reported,超过80,人,S41,Sparkling Cyanide and Other Poisons,官方页面转述,所列字段已核官方页面；非整书核验,情节剧透,2026-12-06,仅记录口径边界；不得作为66部小说的案件数或比例分子,,,
+P03-E037,P03-W001,Alfred Inglethorp,culprit_name,Alfred Inglethorp,人物,S44,第12章末；第13章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W001-C01,P03-ED001,
+P03-E038,P03-W001,Evelyn Howard,culprit_name,Evelyn Howard,人物,S44,第12章末信件；第13章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W001-C01,P03-ED001,
+P03-E039,P03-W001,Alfred Inglethorp,responsibility_raw,共谋,责任,S44,第12章末；第13章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W001-C01,P03-ED001,
+P03-E040,P03-W001,Evelyn Howard,responsibility_raw,共谋,责任,S44,第12章末信件；第13章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W001-C01,P03-ED001,
+P03-E041,P03-W001,Alfred Inglethorp,relationship_raw,丈夫,关系,S44,第1章；第13章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W001-C01,P03-ED001,Mrs Inglethorp
+P03-E042,P03-W001,Alfred Inglethorp,relationship_raw,此前担任其秘书,关系,S44,第1章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,与丈夫关系分行；保留时间先后,P03-W001-C01,P03-ED001,Mrs Inglethorp
+P03-E043,P03-W001,Alfred Inglethorp,occupation_raw,秘书,职业原始描述,S44,第1章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,发生在与受害者结婚之前；不当作全部职业史,P03-W001-C01,P03-ED001,
+P03-E044,P03-W001,Evelyn Howard,relationship_raw,女伴兼事务帮手,关系,S44,第1章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,按正文companion和factotum保留角色描述；未推定正式雇佣合同,P03-W001-C01,P03-ED001,Mrs Inglethorp
+P03-E045,P03-W001,Evelyn Howard,social_role_raw,事务帮手,社会角色原始描述,S44,第1章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,不是已核定的职业分类,P03-W001-C01,P03-ED001,
+P03-E046,P03-W001,Mrs Inglethorp,death_site_raw,Styles Court内受害者卧室,地点,S44,第3章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,死亡地点不直接替代投毒行为的发生位置,P03-W001-C01,P03-ED001,
+P03-E047,P03-W001,Styles Court,setting_region_raw,Essex,地域,S44,第1章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,背景地域；不补造坐标,P03-W001-C01,P03-ED001,
+P03-E048,P03-W006,Dr Sheppard,culprit_name,Dr Sheppard,人物,S49,第27章Apologia,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,与既有P03-E027同一人物；一条官方证据与一条正文证据不能计为两人,P03-W006-C01,P03-ED006,
+P03-E049,P03-W006,Dr Sheppard,responsibility_raw,实际行凶,责任,S49,第27章Apologia,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W006-C01,P03-ED006,
+P03-E050,P03-W006,Dr Sheppard,occupation_raw,医生,职业原始描述,S49,第3章医生身份；第10章Dr Sheppard,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W006-C01,P03-ED006,
+P03-E051,P03-W006,Dr Sheppard,relationship_raw,亲近的朋友,关系,S49,第10章The Parlormaid,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W006-C01,P03-ED006,Roger Ackroyd
+P03-E052,P03-W006,Roger Ackroyd,crime_site_raw,Fernly Park书房,地点,S49,第5章Murder；第27章Apologia,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W006-C01,P03-ED006,
+P03-E053,P03-W006,Roger Ackroyd,discovery_site_raw,Fernly Park书房,地点,S49,第5章Murder,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W006-C01,P03-ED006,
+P03-E054,P03-W006,Roger Ackroyd,crime_site_raw,书房,地点,S54,简介,官方页面转述,所列字段已核官方页面；非整书核验,结局剧透,2026-12-07,官方简介辅助核验；地点粒度低于正文，不新增另一地点,P03-W006-C01,,
+P03-E055,P03-W008,Richard Knighton,culprit_name,Richard Knighton,人物,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,
+P03-E056,P03-W008,Ada Mason,culprit_name,Ada Mason,人物,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,
+P03-E057,P03-W008,Richard Knighton,responsibility_raw,共谋,责任,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,
+P03-E058,P03-W008,Richard Knighton,responsibility_raw,实际行凶,责任,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,
+P03-E059,P03-W008,Ada Mason,responsibility_raw,共谋,责任,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,
+P03-E060,P03-W008,Richard Knighton,occupation_raw,秘书,职业原始描述,S51,卷首Cast of Characters；第35章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,所服务者是受害者父亲，不是受害者本人；表面任职不代表完整真实身份史,P03-W008-C01,P03-ED008,
+P03-E061,P03-W008,Ada Mason,occupation_raw,女仆,职业原始描述,S51,卷首Cast of Characters；第35章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,记录对受害者任职；其他身份与别名尚未结构化,P03-W008-C01,P03-ED008,
+P03-E062,P03-W008,Richard Knighton,relationship_raw,受害者父亲的秘书,关系,S51,卷首Cast of Characters；第35章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,间接关系；不能归为受害者本人的秘书,P03-W008-C01,P03-ED008,Ruth Kettering
+P03-E063,P03-W008,Ada Mason,relationship_raw,受害者的女仆,关系,S51,卷首Cast of Characters；第35章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W008-C01,P03-ED008,Ruth Kettering
+P03-E064,P03-W008,Ruth Kettering,crime_site_raw,蓝色列车包厢,地点,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,结尾说明死亡早于列车抵达巴黎Gare de Lyon；不把最初推测的时地当最终结论,P03-W008-C01,P03-ED008,
+P03-E065,P03-W008,Ruth Kettering,body_relocation_destination_raw,相邻包厢,地点,S51,第35章Explanations,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,记录中途移置位置；不直接等同最终发现位置；不补造包厢号,P03-W008-C01,P03-ED008,
+P03-E066,P03-W010,Anne Protheroe,culprit_name,Anne Protheroe,人物,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W010-C01,P03-ED010,
+P03-E067,P03-W010,Lawrence Redding,culprit_name,Lawrence Redding,人物,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W010-C01,P03-ED010,
+P03-E068,P03-W010,Anne Protheroe,responsibility_raw,共谋,责任,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W010-C01,P03-ED010,
+P03-E069,P03-W010,Anne Protheroe,responsibility_raw,实际行凶,责任,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,实际开枪者,P03-W010-C01,P03-ED010,
+P03-E070,P03-W010,Lawrence Redding,responsibility_raw,共谋,责任,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,对Protheroe主要案件的责任；Hawes相关未遂另立案件后记录,P03-W010-C01,P03-ED010,
+P03-E071,P03-W010,Lawrence Redding,occupation_raw,画家,职业原始描述,S53,第3章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W010-C01,P03-ED010,
+P03-E072,P03-W010,Anne Protheroe,relationship_raw,妻子,关系,S53,第3章；第30章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,,P03-W010-C01,P03-ED010,Colonel Protheroe
+P03-E073,P03-W010,Lawrence Redding,relationship_raw,受害者妻子的情人,关系,S53,第3章；第30章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,间接关系；不能改成与受害者本人有恋爱关系,P03-W010-C01,P03-ED010,Colonel Protheroe
+P03-E074,P03-W010,Colonel Protheroe,crime_site_raw,牧师住宅书房的书桌处,地点,S53,第30章；第32章,小说正文转述,所列字段已核正文；非整书核验,结局剧透,2026-12-07,与既有P03-E023发现现场相互核对,P03-W010-C01,P03-ED010,

@@ -1,0 +1,9 @@
+﻿relation_id,work_id,case_id,person_name,victim_name,relationship_raw,evidence_id,source_id,edition_id,locator,category,coding_status,spoiler_level,note
+P03-R001,P03-W001,P03-W001-C01,Alfred Inglethorp,Mrs Inglethorp,丈夫,P03-E041,S44,P03-ED001,第1章；第13章,,原始关系已采集；统一分类待04,结局剧透,
+P03-R002,P03-W001,P03-W001-C01,Alfred Inglethorp,Mrs Inglethorp,此前担任其秘书,P03-E042,S44,P03-ED001,第1章,,原始关系已采集；统一分类待04,结局剧透,与丈夫关系分行；保留时间先后
+P03-R003,P03-W001,P03-W001-C01,Evelyn Howard,Mrs Inglethorp,女伴兼事务帮手,P03-E044,S44,P03-ED001,第1章,,原始关系已采集；统一分类待04,结局剧透,按正文companion和factotum保留角色描述；未推定正式雇佣合同
+P03-R004,P03-W006,P03-W006-C01,Dr Sheppard,Roger Ackroyd,亲近的朋友,P03-E051,S49,P03-ED006,第10章The Parlormaid,,原始关系已采集；统一分类待04,结局剧透,
+P03-R005,P03-W008,P03-W008-C01,Richard Knighton,Ruth Kettering,受害者父亲的秘书,P03-E062,S51,P03-ED008,卷首Cast of Characters；第35章,,原始关系已采集；统一分类待04,结局剧透,间接关系；不能归为受害者本人的秘书
+P03-R006,P03-W008,P03-W008-C01,Ada Mason,Ruth Kettering,受害者的女仆,P03-E063,S51,P03-ED008,卷首Cast of Characters；第35章,,原始关系已采集；统一分类待04,结局剧透,
+P03-R007,P03-W010,P03-W010-C01,Anne Protheroe,Colonel Protheroe,妻子,P03-E072,S53,P03-ED010,第3章；第30章,,原始关系已采集；统一分类待04,结局剧透,
+P03-R008,P03-W010,P03-W010-C01,Lawrence Redding,Colonel Protheroe,受害者妻子的情人,P03-E073,S53,P03-ED010,第3章；第30章,,原始关系已采集；统一分类待04,结局剧透,间接关系；不能改成与受害者本人有恋爱关系

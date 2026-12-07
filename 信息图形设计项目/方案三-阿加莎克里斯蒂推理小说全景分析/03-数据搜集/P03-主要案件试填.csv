@@ -1,0 +1,5 @@
+﻿case_id,work_id,case_scope,victim_name,source_id,edition_id,locator,verification_status,remaining,accessed_date
+P03-W001-C01,P03-W001,主要案件试填,Mrs Inglethorp,S44,P03-ED001,第3章；第12—13章,已核所列主要案件字段；非整书核验,投毒行为的具体发生位置、直接关联案件及全部人物字段待补,2026-12-07
+P03-W006-C01,P03-W006,主要案件试填,Roger Ackroyd,S49,P03-ED006,第5章；第27章Apologia,已核所列主要案件字段；非整书核验,Ferrars相关往事及其他直接关联犯罪尚未完整采集,2026-12-07
+P03-W008-C01,P03-W008,主要案件试填,Ruth Kettering,S51,P03-ED008,第11章；第35章Explanations,已核所列主要案件字段；非整书核验,发现现场的具体铺位与作案包厢对应、直接关联犯罪尚待补齐,2026-12-07
+P03-W010-C01,P03-W010,主要案件试填,Colonel Protheroe,S53,P03-ED010,第30章；第32章,已核所列主要案件字段；非整书核验,Hawes相关未遂事件及其他直接关联犯罪尚未完整采集,2026-12-07

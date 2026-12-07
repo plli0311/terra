@@ -1,0 +1,11 @@
+﻿edition_id,work_id,source_id,language,host,host_ebook_id,catalogue_url,fulltext_url,verification_status,publisher,publication_year,translator,isbn,title_zh_version,accessed_date,note
+P03-ED001,P03-W001,S44,en,Project Gutenberg,863,https://www.gutenberg.org/ebooks/863,https://www.gutenberg.org/cache/epub/863/pg863-images.html,已核主要案件所列字段,,,,,,2026-12-07,电子文本为本轮定位版本；纸本底本、印次、ISBN和中文对应版本尚待核实；不等于逐章全文核验
+P03-ED002,P03-W002,S45,en,Project Gutenberg,1155,https://www.gutenberg.org/ebooks/1155,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED003,P03-W003,S46,en,Project Gutenberg,58866,https://www.gutenberg.org/ebooks/58866,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED004,P03-W004,S47,en,Project Gutenberg,61168,https://www.gutenberg.org/ebooks/61168,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED005,P03-W005,S48,en,Project Gutenberg,65238,https://www.gutenberg.org/ebooks/65238,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED006,P03-W006,S49,en,Project Gutenberg,69087,https://www.gutenberg.org/ebooks/69087,https://www.gutenberg.org/cache/epub/69087/pg69087-images.html,已核主要案件所列字段,,,,,,2026-12-07,电子文本为本轮定位版本；纸本底本、印次、ISBN和中文对应版本尚待核实；不等于逐章全文核验
+P03-ED007,P03-W007,S50,en,Project Gutenberg,70114,https://www.gutenberg.org/ebooks/70114,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED008,P03-W008,S51,en,Project Gutenberg,72824,https://www.gutenberg.org/ebooks/72824,https://www.gutenberg.org/cache/epub/72824/pg72824-images.html,已核主要案件所列字段,,,,,,2026-12-07,电子文本为本轮定位版本；纸本底本、印次、ISBN和中文对应版本尚待核实；不等于逐章全文核验
+P03-ED009,P03-W009,S52,en,Project Gutenberg,75288,https://www.gutenberg.org/ebooks/75288,,已确认目录全文入口；情节未核,,,,,,2026-12-07,目录提供Read online入口；fulltext_url空白表示本轮未登记正文直链；纸本及中文版本待核
+P03-ED010,P03-W010,S53,en,Project Gutenberg,78220,https://www.gutenberg.org/ebooks/78220,https://www.gutenberg.org/cache/epub/78220/pg78220-images.html,已核主要案件所列字段,,,,,,2026-12-07,电子文本为本轮定位版本；纸本底本、印次、ISBN和中文对应版本尚待核实；不等于逐章全文核验
