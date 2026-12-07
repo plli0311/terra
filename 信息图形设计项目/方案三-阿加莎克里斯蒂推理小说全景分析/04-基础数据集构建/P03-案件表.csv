@@ -1,0 +1,5 @@
+﻿case_id,work_id,case_label,case_scope,all_related_cases_status,source_row_id,source_table
+P03-W001-C01,P03-W001,Mrs Inglethorp遇害主要案件,主要案件试填,未完成全书案件采集,P03-W001-C01,../03-数据搜集/P03-主要案件试填.csv
+P03-W006-C01,P03-W006,Roger Ackroyd遇害主要案件,主要案件试填,未完成全书案件采集,P03-W006-C01,../03-数据搜集/P03-主要案件试填.csv
+P03-W008-C01,P03-W008,Ruth Kettering遇害主要案件,主要案件试填,未完成全书案件采集,P03-W008-C01,../03-数据搜集/P03-主要案件试填.csv
+P03-W010-C01,P03-W010,Colonel Protheroe遇害主要案件,主要案件试填,未完成全书案件采集,P03-W010-C01,../03-数据搜集/P03-主要案件试填.csv

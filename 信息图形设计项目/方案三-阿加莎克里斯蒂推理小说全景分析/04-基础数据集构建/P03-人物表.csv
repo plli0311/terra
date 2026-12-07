@@ -1,0 +1,20 @@
+﻿person_id,work_id,name_en,global_person_id,cross_work_status,source_table,source_row_id
+P03-W001-P01,P03-W001,Mrs Inglethorp,,未建立跨作品身份合并,../03-数据搜集/P03-主要案件试填.csv,P03-W001-C01
+P03-W006-P01,P03-W006,Roger Ackroyd,,未建立跨作品身份合并,../03-数据搜集/P03-主要案件试填.csv,P03-W006-C01
+P03-W008-P01,P03-W008,Ruth Kettering,,未建立跨作品身份合并,../03-数据搜集/P03-主要案件试填.csv,P03-W008-C01
+P03-W010-P01,P03-W010,Colonel Protheroe,,未建立跨作品身份合并,../03-数据搜集/P03-主要案件试填.csv,P03-W010-C01
+P03-W001-P02,P03-W001,Alfred Inglethorp,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E039
+P03-W001-P03,P03-W001,Evelyn Howard,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E040
+P03-W006-P02,P03-W006,Dr Sheppard,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E049
+P03-W008-P02,P03-W008,Richard Knighton,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E057
+P03-W008-P03,P03-W008,Ada Mason,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E059
+P03-W010-P02,P03-W010,Anne Protheroe,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E068
+P03-W010-P03,P03-W010,Lawrence Redding,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E070
+P03-W020-P01,P03-W020,Hercule Poirot,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E013
+P03-W020-P02,P03-W020,Superintendent Battle,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E014
+P03-W020-P03,P03-W020,Colonel Race,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E015
+P03-W020-P04,P03-W020,Ariadne Oliver,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E016
+P03-W014-P01,P03-W014,Hercule Poirot,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E017
+P03-W022-P01,P03-W022,Hercule Poirot,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E018
+P03-W010-P04,P03-W010,Miss Marple,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E019
+P03-W036-P01,P03-W036,Colonel Johnny Race,,未建立跨作品身份合并,../03-数据搜集/P03-字段证据初表.csv,P03-E020

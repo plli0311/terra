@@ -1,0 +1,5 @@
+﻿relation_code,label,relationship_records,known_work_count,scope,inference_scope,metric_id
+REL01,配偶,2,2,4部主要案件已采集关系,样本记录命中数；不推断66部总体,P03-M04
+REL04,直接工作或服务,3,2,4部主要案件已采集关系,样本记录命中数；不推断66部总体,P03-M04
+REL05,社交熟识,1,1,4部主要案件已采集关系,样本记录命中数；不推断66部总体,P03-M04
+REL06,经第三人关联,2,2,4部主要案件已采集关系,样本记录命中数；不推断66部总体,P03-M04

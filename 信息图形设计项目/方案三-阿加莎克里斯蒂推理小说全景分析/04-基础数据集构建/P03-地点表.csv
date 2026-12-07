@@ -1,0 +1,12 @@
+﻿location_id,work_id,place_name,spatial_level,venue_code,venue_coding_status,country,city,latitude,longitude,geocoding_status
+P03-W001-L01,P03-W001,Styles Court内受害者卧室,房间,RESIDENCE,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W001-L02,P03-W001,Essex,地域,,此层级不直接编码场所类型,,,,,未执行地理定位
+P03-W006-L01,P03-W006,Fernly Park书房,房间,RESIDENCE,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W008-L01,P03-W008,蓝色列车包厢,交通工具内部,TRANSPORT,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W008-L02,P03-W008,相邻包厢,交通工具内部,TRANSPORT,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W010-L01,P03-W010,牧师住宅书房,房间,RESIDENCE,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W014-L01,P03-W014,列车包厢,交通工具内部,TRANSPORT,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W022-L01,P03-W022,尼罗河游船旅程,背景场景,TRANSPORT,研究者按已确认方案编码,,,,,未执行地理定位
+P03-W026-L01,P03-W026,Soldier Island,岛屿,,此层级不直接编码场所类型,,,,,未执行地理定位
+P03-W026-L02,P03-W026,德文海岸附近,地域,,此层级不直接编码场所类型,,,,,未执行地理定位
+P03-W036-L01,P03-W036,伦敦西区餐厅,具体场所,WORK_PUBLIC,研究者按已确认方案编码,,,,,未执行地理定位

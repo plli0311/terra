@@ -1,0 +1,9 @@
+﻿investigation_id,work_id,person_id,name_raw,investigator_group_id,role,list_completeness,evidence_id
+P03-E013-I,P03-W020,P03-W020-P01,Hercule Poirot,,调查者,仅所列正向证据；全书名单待核,P03-E013
+P03-E014-I,P03-W020,P03-W020-P02,Superintendent Battle,,调查者,仅所列正向证据；全书名单待核,P03-E014
+P03-E015-I,P03-W020,P03-W020-P03,Colonel Race,,调查者,仅所列正向证据；全书名单待核,P03-E015
+P03-E016-I,P03-W020,P03-W020-P04,Ariadne Oliver,,调查者,仅所列正向证据；全书名单待核,P03-E016
+P03-E017-I,P03-W014,P03-W014-P01,Hercule Poirot,,调查者,仅所列正向证据；全书名单待核,P03-E017
+P03-E018-I,P03-W022,P03-W022-P01,Hercule Poirot,,调查者,仅所列正向证据；全书名单待核,P03-E018
+P03-E019-I,P03-W010,P03-W010-P04,Miss Marple,,调查者,仅所列正向证据；全书名单待核,P03-E019
+P03-E020-I,P03-W036,P03-W036-P01,Colonel Johnny Race,,调查者,仅所列正向证据；全书名单待核,P03-E020
