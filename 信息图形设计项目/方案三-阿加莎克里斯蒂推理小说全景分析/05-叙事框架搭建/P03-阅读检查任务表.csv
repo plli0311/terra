@@ -1,0 +1,6 @@
+﻿task_id,figure_id,reader_task,expected_answer,primary_proposition_id,test_mode,retained_elements,test_status,stimulus_version,output_size,reader_code,reader_answer,elapsed_seconds,misreading_location,revision,retest_result,narrative_version
+P03-T01,P03-F01,在图一找到《帷幕》的出版年份，并判断能否读出精确写作年。,1975年出版；写作仅确定为二战期间，不能读出具体写作年。,P03-N03,遮长文读图,标题、图形、图例及关键短注,未测,,,,,,,,,P03-NAR-v0.1
+P03-T02,P03-F02,在图二找到《寓所谜案》的调查者与主要案件地点。,马普尔、牧师住宅书房；犯罪发生与发现现场的用途有明确标签。,P03-N13,遮长文读图,标题、图形、图例及关键短注,未测,,,,,,,,,P03-NAR-v0.1
+P03-T03,P03-F02,待补调查者是否表示该作品没有调查者？,不能。待补表示资料未完成，不能推断不存在。,,遮长文读图,标题、图形、图例及关键短注,未测,,,,,,,,,P03-NAR-v0.1
+P03-T04,P03-F03,区分Alfred的身份与对受害者的关系。,秘书是有时间条件的职业记录；配偶及此前秘书是分别保存的对受害者关系，身份与关系列分开。,P03-N06,遮长文读图,标题、图形、图例及关键短注,未测,,,,,,,,,P03-NAR-v0.1
+P03-T05,P03-F03,解释关系图的2、2、1、2为什么不能相加作总作品数。,类别允许重叠，范围为4部主要案件的已采关系；每类按作品去重。,P03-N08,遮长文读图,标题、图形、图例及关键短注,未测,,,,,,,,,P03-NAR-v0.1
