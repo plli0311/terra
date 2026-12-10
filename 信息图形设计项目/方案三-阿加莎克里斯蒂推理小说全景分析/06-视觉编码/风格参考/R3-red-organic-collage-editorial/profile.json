@@ -1,0 +1,372 @@
+{
+  "system_version": "1.0",
+  "profile_id": "red-organic-collage-editorial",
+  "profile_version": "0.1",
+  "basis_kind": "observed",
+  "references": {
+    "R3": "D:/pixcall图库/Pixcall/信息图表/收藏到_inspiration_for_collages.jpeg",
+    "R3-E01": "R3，全页：中部建筑拼贴与红色底、侧边浅色曲面交错。",
+    "R3-E02": "R3，整体：偏暗红、暖浅底、黑白图像构成主色；少量细白线。",
+    "R3-E03": "R3，左右留白与中央：圆润凹凸白形从两边伸入中央，纵向图像被间歇显露。",
+    "R3-E04": "R3，建筑与微小人物：建筑拼贴占主要高度，人物小且辅助尺度。",
+    "R3-E05": "R3，拼贴主脊与引线：黑白照片裁片、少量轮廓线及折线引线叠加。",
+    "R3-E06": "R3，弧形色面与图像：大形边界圆润且干净，图片裁边较硬。",
+    "R3-E07": "R3，中央与周边：主脊图像保留大量建筑细节，周边符号细小。",
+    "R3-E08": "R3，浅底与照片：浅底有轻微纸感，照片的明暗纹理与底面不同。",
+    "R3-E09": "R3，建筑层叠与楼梯：不同空间片段层叠，不构成可核实的统一地理空间。",
+    "R3-E10": "R3，左右文字凹槽：图像集中中间，左右多个浅底文字岛交替分布。",
+    "R3-E11": "R3，中部建筑主形：中央竖向图像形成显著主脊，红色模块题提供次级导航。",
+    "R3-E12": "R3，圆润负形与直角建筑：柔和轮廓与硬直建筑、阶梯形成几何反差。"
+  },
+  "modules": {
+    "A1": "active",
+    "B1": "active",
+    "B2": "pending",
+    "B3": "active",
+    "B4": "active",
+    "C1": "active",
+    "C2": "active",
+    "C3": "active",
+    "C4": "active",
+    "D1": "active",
+    "E1": "active",
+    "E2": "active",
+    "E3": "active"
+  },
+  "slots": {
+    "hero": "主视觉对象或主形",
+    "supporting_images": "次级主题资料图像",
+    "headline": "已确定的主标题",
+    "section_text": "已核内容与说明"
+  },
+  "conditions": {
+    "use_surface_texture": {
+      "zh": "任务启用该参考的表面质感处理",
+      "en": "The task enables the reference-specific surface treatment"
+    }
+  },
+  "rules": [
+    {
+      "id": "R3-S01",
+      "module": "A1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以{{hero}}构成纵向拼贴主脊，让红色图像区与浅色文字区交错咬合。",
+      "en": "Build a vertical collage spine from {{hero}}, interlocking red image areas with light text areas.",
+      "evidence": [
+        "R3-E01"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "红色与浅底交接必须帮助分区。"
+    },
+    {
+      "id": "R3-S02",
+      "module": "B1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "使用暖浅底、克制红色面和黑白{{supporting_images}}，以少量白色细线分离局部。",
+      "en": "Use a warm light ground, restrained red fields and monochrome {{supporting_images}}, with sparse fine white separating lines.",
+      "evidence": [
+        "R3-E02"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不以红色深浅暗示未定义的数值。"
+    },
+    {
+      "id": "R3-S03",
+      "module": "B3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让浅色留白从侧边伸入形成圆润凹槽，沿纵向主脊分配图文；文本保持独立可读块。",
+      "en": "Extend rounded light negative spaces inward from the sides, distributing image and text along the vertical spine while keeping text in readable blocks.",
+      "evidence": [
+        "R3-E03"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "文字块不能被任意曲线挤成极窄长列。"
+    },
+    {
+      "id": "R3-S04",
+      "module": "B4",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "让{{hero}}明显大于次级{{supporting_images}}，细小对象只用于气氛或导航，不作为数量编码。",
+      "en": "Make {{hero}} clearly larger than secondary {{supporting_images}}; use small objects for atmosphere or navigation, not unlabelled counting.",
+      "evidence": [
+        "R3-E04"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "如人物变为计数符号，必须另用等大数据图层。"
+    },
+    {
+      "id": "R3-S05",
+      "module": "C1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "将{{hero}}以清楚的单色裁片拼接，用少量细折线引线连接邻近说明。",
+      "en": "Assemble {{hero}} from clear monochrome cutouts and connect nearby captions with sparse thin angular leaders.",
+      "evidence": [
+        "R3-E05"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "资料引线只表归属，不表路线。"
+    },
+    {
+      "id": "R3-S06",
+      "module": "C2",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "维持圆润色面与硬裁片的边缘对照，关键文字和图元保留清晰边缘。",
+      "en": "Maintain the contrast between rounded color fields and hard-cut imagery, keeping essential text and marks crisp.",
+      "evidence": [
+        "R3-E06"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不要为统一风格将所有边缘模糊化。"
+    },
+    {
+      "id": "R3-S07",
+      "module": "C3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "将细节集中在{{hero}}及少量关键裁片，外围注释区减少插画细节。",
+      "en": "Concentrate detail in {{hero}} and a few key fragments, reducing pictorial detail around annotations.",
+      "evidence": [
+        "R3-E07"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "侧栏不额外加入复杂装饰。"
+    },
+    {
+      "id": "R3-S08",
+      "module": "C4",
+      "field": "style",
+      "category": "style",
+      "variation": "conditional",
+      "priority": "should",
+      "zh": "区分背景轻微纸感与照片自带细节，避免纹理覆盖文字、刻度和表格。",
+      "en": "Distinguish subtle background paper texture from photographic detail, and keep texture off text, ticks and tables.",
+      "evidence": [
+        "R3-E08"
+      ],
+      "when": "use_surface_texture",
+      "requires": [],
+      "excludes": [],
+      "check": "不能据像素纹理断言真实印刷工艺。"
+    },
+    {
+      "id": "R3-S09",
+      "module": "D1",
+      "field": "subject",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "用{{supporting_images}}构成主题资料拼贴，允许编辑性叠置；具体地点或人物均须另核来源。",
+      "en": "Build a thematic documentary collage from {{supporting_images}}, allowing editorial layering while independently sourcing specific places or people.",
+      "evidence": [
+        "R3-E09"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不将拼贴空间当真实案发地图。"
+    },
+    {
+      "id": "R3-S10",
+      "module": "E1",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "把{{section_text}}置于间隔清楚的浅底文字岛，与中央密集图像交替。",
+      "en": "Place {{section_text}} in separated light text islands alternating with the dense central imagery.",
+      "evidence": [
+        "R3-E10"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "低密度区应保留，不能全填装饰字。"
+    },
+    {
+      "id": "R3-S11",
+      "module": "E2",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "以{{hero}}建立纵向入口，再用红色模块标题和邻近引线指向{{section_text}}。",
+      "en": "Use {{hero}} as the vertical entry point, then guide readers to {{section_text}} with red section headings and nearby leaders.",
+      "evidence": [
+        "R3-E11"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "实际视线路径待试读，不声称已验证。"
+    },
+    {
+      "id": "R3-S12",
+      "module": "E3",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "保留圆润留白与直线裁片的形态反差，不为造型牺牲数据图的直角对齐。",
+      "en": "Retain the contrast between rounded negative space and rectilinear cutouts without sacrificing the orthogonal alignment of data charts.",
+      "evidence": [
+        "R3-E12"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "条形、表格和关系标签仍应稳定对齐。"
+    }
+  ],
+  "analysis": {
+    "name": "红白流动留白与单色拼贴",
+    "classification": {
+      "logic": "待核；当前只确认图文模块并置",
+      "label": "编辑式拼贴海报；正式信息图标签待核",
+      "basis": "周边多个文字模块配中心拼贴，可见结构不足以确认定量字段或连续时间编码。"
+    },
+    "existing_report": null,
+    "observations": [
+      {
+        "evidence_id": "R3-E01",
+        "module": "A1",
+        "region": "全页",
+        "observation": "中部建筑拼贴与红色底、侧边浅色曲面交错。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E02",
+        "module": "B1",
+        "region": "整体",
+        "observation": "偏暗红、暖浅底、黑白图像构成主色；少量细白线。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E03",
+        "module": "B3",
+        "region": "左右留白与中央",
+        "observation": "圆润凹凸白形从两边伸入中央，纵向图像被间歇显露。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E04",
+        "module": "B4",
+        "region": "建筑与微小人物",
+        "observation": "建筑拼贴占主要高度，人物小且辅助尺度。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E05",
+        "module": "C1",
+        "region": "拼贴主脊与引线",
+        "observation": "黑白照片裁片、少量轮廓线及折线引线叠加。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E06",
+        "module": "C2",
+        "region": "弧形色面与图像",
+        "observation": "大形边界圆润且干净，图片裁边较硬。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E07",
+        "module": "C3",
+        "region": "中央与周边",
+        "observation": "主脊图像保留大量建筑细节，周边符号细小。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E08",
+        "module": "C4",
+        "region": "浅底与照片",
+        "observation": "浅底有轻微纸感，照片的明暗纹理与底面不同。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E09",
+        "module": "D1",
+        "region": "建筑层叠与楼梯",
+        "observation": "不同空间片段层叠，不构成可核实的统一地理空间。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E10",
+        "module": "E1",
+        "region": "左右文字凹槽",
+        "observation": "图像集中中间，左右多个浅底文字岛交替分布。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E11",
+        "module": "E2",
+        "region": "中部建筑主形",
+        "observation": "中央竖向图像形成显著主脊，红色模块题提供次级导航。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R3-E12",
+        "module": "E3",
+        "region": "圆润负形与直角建筑",
+        "observation": "柔和轮廓与硬直建筑、阶梯形成几何反差。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      }
+    ],
+    "extensions": {
+      "14": "标题与正文层级，见B3和E2",
+      "15": "符号／数值几何保护，见B4和C1",
+      "16": "限制纹理和装饰进入标签区域，见C2和C4"
+    },
+    "limitations": [
+      "单张参考，只支持作品级候选规则",
+      "B2统一物理光线依据不足，保持pending",
+      "未识别真实字体、精确源色和制作工艺",
+      "未生成图像，未做跨主题验证"
+    ],
+    "counterfactual_checks": [
+      {
+        "test": "替换主图对象，保持色彩职责与图文组织",
+        "expected": "仍应能辨认候选画法；待生成验证"
+      },
+      {
+        "test": "打乱图文邻接或取消主次层级",
+        "expected": "可能降低检索与风格识别；只是待验证推断"
+      }
+    ],
+    "maturity": "初提未测",
+    "image_review_status": "not_generated"
+  }
+}

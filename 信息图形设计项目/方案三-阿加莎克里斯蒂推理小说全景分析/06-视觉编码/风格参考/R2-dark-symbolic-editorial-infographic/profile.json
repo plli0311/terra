@@ -1,0 +1,372 @@
+{
+  "system_version": "1.0",
+  "profile_id": "dark-symbolic-editorial-infographic",
+  "profile_version": "0.1",
+  "basis_kind": "observed",
+  "references": {
+    "R2": "D:/pixcall图库/Pixcall/信息图表/故事_Pin_图图片-(9).jpeg",
+    "R2-E01": "R2，中心与边缘：大型红色对称曲带及中央竖形主导画面，资料和统计环绕。",
+    "R2-E02": "R2，整页：黑底、红色带、黄色大字与小图标，另有浅灰图像。",
+    "R2-E03": "R2，中轴与上下：近对称左右展开，中间长条竖置大字，底部连续统计区。",
+    "R2-E04": "R2，中央大字与小图表：中央文字及符号远大于外围正文，人物剪影大小分级。",
+    "R2-E05": "R2，红带与人物：红带有明暗渐层，人物为抠图轮廓并有黄色外描边。",
+    "R2-E06": "R2，曲带与剪影边缘：曲线外缘利落，内侧暗部柔化，人物外描边清晰。",
+    "R2-E07": "R2，人物与符号：主形强调轮廓与层叠，人物保留辨认所需照片细节。",
+    "R2-E08": "R2，主形与背景：黑底相对平整，红带渐层明显，未见稳定纸纹依据。",
+    "R2-E09": "R2，围绕主形的人物：多个人物姿态围绕大形排列，各有相邻小资料。",
+    "R2-E10": "R2，边栏与底部：小字、图标和微型统计高度密集，中心保有大图形区。",
+    "R2-E11": "R2，中央黄字：黄色大标题和中央竖字显著，底部统计形成次级入口。",
+    "R2-E12": "R2，对称主形与不对称人物：近对称红带与不同人物姿态形成静态骨架和变化节奏。"
+  },
+  "modules": {
+    "A1": "active",
+    "B1": "active",
+    "B2": "pending",
+    "B3": "active",
+    "B4": "active",
+    "C1": "active",
+    "C2": "active",
+    "C3": "active",
+    "C4": "active",
+    "D1": "active",
+    "E1": "active",
+    "E2": "active",
+    "E3": "active"
+  },
+  "slots": {
+    "hero": "主视觉对象或主形",
+    "supporting_images": "次级主题资料图像",
+    "headline": "已确定的主标题",
+    "section_text": "已核内容与说明"
+  },
+  "conditions": {
+    "use_surface_texture": {
+      "zh": "任务启用该参考的表面质感处理",
+      "en": "The task enables the reference-specific surface treatment"
+    }
+  },
+  "rules": [
+    {
+      "id": "R2-S01",
+      "module": "A1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "用大型主题符号{{hero}}建立中心骨架，将{{supporting_images}}与数据模块分配到其外侧和底部。",
+      "en": "Use a large thematic symbol, {{hero}}, as the central scaffold, distributing {{supporting_images}} and data modules around its edges and base.",
+      "evidence": [
+        "R2-E01"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "主符号需服务主题且不遮蔽必读数据。"
+    },
+    {
+      "id": "R2-S02",
+      "module": "B1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "保留深底、红色主形、暖黄色文字强调与浅灰资料图的职责分工。",
+      "en": "Keep a dark ground, red structural forms, warm yellow typographic accents and light gray documentary imagery in distinct roles.",
+      "evidence": [
+        "R2-E02"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "红黄在同一图例内不得指向冲突类别。"
+    },
+    {
+      "id": "R2-S03",
+      "module": "B3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "围绕竖向中轴形成成对的曲线区域，外围按模块对齐，并为底部统计保留独立直角区域。",
+      "en": "Build paired curved areas around a vertical axis, align surrounding modules, and reserve a separate orthogonal zone for bottom statistics.",
+      "evidence": [
+        "R2-E03"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "底部统计不能随装饰曲面扭曲。"
+    },
+    {
+      "id": "R2-S04",
+      "module": "B4",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "以{{headline}}和{{hero}}建立大尺度入口，资料图和{{section_text}}保持次级层次；定量符号另锁尺度。",
+      "en": "Use {{headline}} and {{hero}} as large-scale entry points, with smaller documentary figures and {{section_text}}; quantitative marks retain separate scales.",
+      "evidence": [
+        "R2-E04"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "避免因造型大小让读者误以为人物数量或影响力不同。"
+    },
+    {
+      "id": "R2-S05",
+      "module": "C1",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "主符号可用受控明暗塑造层叠感；人物资料用清楚的剪影边界和细亮边与深底分离。",
+      "en": "Use controlled tonal variation to layer the main symbol, and separate documentary figures from the dark ground with clear silhouettes and thin bright outlines.",
+      "evidence": [
+        "R2-E05"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "精确数据条形仍用平直边界和一致尺度。"
+    },
+    {
+      "id": "R2-S06",
+      "module": "C2",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "让主轮廓保持硬边，内部明暗只在符号内部过渡，次级剪影边缘清晰。",
+      "en": "Keep outer contours crisp, confine soft tonal transitions to the symbol interior, and preserve clear secondary silhouettes.",
+      "evidence": [
+        "R2-E06"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "渐层不得侵入小字和图例背景。"
+    },
+    {
+      "id": "R2-S07",
+      "module": "C3",
+      "field": "style",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "将完成度集中在{{hero}}的轮廓组织与关键{{supporting_images}}，其余模块按可读性简化。",
+      "en": "Concentrate finish on the contour structure of {{hero}} and key {{supporting_images}}, simplifying other modules for legibility.",
+      "evidence": [
+        "R2-E07"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不要平均增加光泽和纹理。"
+    },
+    {
+      "id": "R2-S08",
+      "module": "C4",
+      "field": "style",
+      "category": "style",
+      "variation": "conditional",
+      "priority": "should",
+      "zh": "背景保持平整深色，材质效果限制于主符号内部，不添加无依据的纸纹。",
+      "en": "Keep the background flat and dark, confining material effects to the main symbol rather than adding unsupported paper grain.",
+      "evidence": [
+        "R2-E08"
+      ],
+      "when": "use_surface_texture",
+      "requires": [],
+      "excludes": [],
+      "check": "黑底不做遍布全页的噪点。"
+    },
+    {
+      "id": "R2-S09",
+      "module": "D1",
+      "field": "subject",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "将{{supporting_images}}作为沿主题骨架分组的次级人物或物件，分别连接其真实说明。",
+      "en": "Group {{supporting_images}} as secondary people or objects along the thematic scaffold, each with its own factual caption.",
+      "evidence": [
+        "R2-E09"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不继承参考中的歌手、舞台姿态、十字等题材。"
+    },
+    {
+      "id": "R2-S10",
+      "module": "E1",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "将密集记录聚成明确模块，中央主形与数据区之间保留间隔；记录增多时优先扩展模块。",
+      "en": "Cluster dense records into distinct modules with gaps between the central symbol and data; expand modules as records increase.",
+      "evidence": [
+        "R2-E10"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不能照搬参考的小字密度到A2最小字号以下。"
+    },
+    {
+      "id": "R2-S11",
+      "module": "E2",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "must",
+      "zh": "先让{{headline}}和中心符号吸引注意，再以清楚分区标题引导至外围和底部数据。",
+      "en": "Let {{headline}} and the central symbol attract attention first, then guide readers to peripheral and bottom data with clear section headings.",
+      "evidence": [
+        "R2-E11"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "一眼能找到数据入口而非只看到主题符号。"
+    },
+    {
+      "id": "R2-S12",
+      "module": "E3",
+      "field": "narrative",
+      "category": "style",
+      "variation": "core",
+      "priority": "should",
+      "zh": "保留稳定中轴与不完全对称的次级对象，使用亮暗对照形成张力。",
+      "en": "Retain a stable axis with not-quite-symmetrical secondary objects, using light-dark contrast for tension.",
+      "evidence": [
+        "R2-E12"
+      ],
+      "when": null,
+      "requires": [],
+      "excludes": [],
+      "check": "不要为了对称复制数据或添加不存在的人物。"
+    }
+  ],
+  "analysis": {
+    "name": "黑红金中心隐喻与数据群",
+    "classification": {
+      "logic": "编目为主、兼编年（暂定）",
+      "label": "01 混合型信息图形（暂定）",
+      "basis": "中心符号组织人物、年代和资料；顶部地图、底部多种统计图，无法仅凭缩略图核实数值口径。"
+    },
+    "existing_report": null,
+    "observations": [
+      {
+        "evidence_id": "R2-E01",
+        "module": "A1",
+        "region": "中心与边缘",
+        "observation": "大型红色对称曲带及中央竖形主导画面，资料和统计环绕。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E02",
+        "module": "B1",
+        "region": "整页",
+        "observation": "黑底、红色带、黄色大字与小图标，另有浅灰图像。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E03",
+        "module": "B3",
+        "region": "中轴与上下",
+        "observation": "近对称左右展开，中间长条竖置大字，底部连续统计区。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E04",
+        "module": "B4",
+        "region": "中央大字与小图表",
+        "observation": "中央文字及符号远大于外围正文，人物剪影大小分级。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E05",
+        "module": "C1",
+        "region": "红带与人物",
+        "observation": "红带有明暗渐层，人物为抠图轮廓并有黄色外描边。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E06",
+        "module": "C2",
+        "region": "曲带与剪影边缘",
+        "observation": "曲线外缘利落，内侧暗部柔化，人物外描边清晰。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E07",
+        "module": "C3",
+        "region": "人物与符号",
+        "observation": "主形强调轮廓与层叠，人物保留辨认所需照片细节。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E08",
+        "module": "C4",
+        "region": "主形与背景",
+        "observation": "黑底相对平整，红带渐层明显，未见稳定纸纹依据。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E09",
+        "module": "D1",
+        "region": "围绕主形的人物",
+        "observation": "多个人物姿态围绕大形排列，各有相邻小资料。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E10",
+        "module": "E1",
+        "region": "边栏与底部",
+        "observation": "小字、图标和微型统计高度密集，中心保有大图形区。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E11",
+        "module": "E2",
+        "region": "中央黄字",
+        "observation": "黄色大标题和中央竖字显著，底部统计形成次级入口。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      },
+      {
+        "evidence_id": "R2-E12",
+        "module": "E3",
+        "region": "对称主形与不对称人物",
+        "observation": "近对称红带与不同人物姿态形成静态骨架和变化节奏。",
+        "inference": "规则为基于该观察的迁移候选，实际读者效果未测试"
+      }
+    ],
+    "extensions": {
+      "14": "标题与正文层级，见B3和E2",
+      "15": "符号／数值几何保护，见B4和C1",
+      "16": "限制纹理和装饰进入标签区域，见C2和C4"
+    },
+    "limitations": [
+      "单张参考，只支持作品级候选规则",
+      "B2统一物理光线依据不足，保持pending",
+      "未识别真实字体、精确源色和制作工艺",
+      "未生成图像，未做跨主题验证"
+    ],
+    "counterfactual_checks": [
+      {
+        "test": "替换主图对象，保持色彩职责与图文组织",
+        "expected": "仍应能辨认候选画法；待生成验证"
+      },
+      {
+        "test": "打乱图文邻接或取消主次层级",
+        "expected": "可能降低检索与风格识别；只是待验证推断"
+      }
+    ],
+    "maturity": "初提未测",
+    "image_review_status": "not_generated"
+  }
+}
